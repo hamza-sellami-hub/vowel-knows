@@ -1,0 +1,15 @@
+{
+  "test5_template_match": {
+    "n_Aplus_n": 32,
+    "n_an": 68,
+    "Aplus_n_predInternal": 4,
+    "Aplus_n_predNotInternal": 28,
+    "an_predInternal": 17,
+    "an_predNotInternal": 51,
+    "fisher_p_greater": 0.9595407252776714,
+    "odds_ratio": 0.42857142857142855,
+    "macroF1_all1047": 0.6915381587360451,
+    "accuracy_all1047": 0.7507163323782235
+  },
+  "agrees_with_test5_mixed": true
+}

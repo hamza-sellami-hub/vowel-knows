@@ -1,0 +1,18 @@
+{
+ "coding": "robust (25 consonant-final unchanged-stem -an plurals External)",
+ "U_raw": {
+  "a_last_vowel": 0.18312588940898444,
+  "a_vocalised": 0.17784000666440292,
+  "bp_vocalised": 0.014139417354015693
+ },
+ "U_corrected": {
+  "a_last_vowel": 0.18562550347679632,
+  "a_vocalised": 0.2572751271225354,
+  "bp_vocalised": 0.12800361022505732
+ },
+ "ratio": 0.7215058274497959,
+ "diff": 0.1292715168974781,
+ "perms": 300,
+ "seed": 20261213,
+ "note": "post hoc, point estimates only; null permutes type_robust over the database"
+}

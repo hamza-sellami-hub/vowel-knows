@@ -1,0 +1,105 @@
+key,kind,tribe_or_place,region,basis
+Tiznit,place,Tiznit,AA,geography
+Ida Umartini,place,Idaw Martini,AA,Stroomer bibliography (El Alaoui: 'Idaw Martini de l'Anti-Atlas')
+IuT,place,Ida ou Tanan,WHA,geography
+Wawzgit,place,Ouaouzguite,EHA,geography
+Iġrm,place,Igherm,AA,geography
+Igd,place,Igdmiwn (Guedmioua),EHA,"Stroomer 2003 (Köppe blurb): Guedmioua 'on the northern slopes of the High Atlas, south of Marrakech'"
+Lax,place,Laxsass,AA,geography
+Imsf,place,Imsfiwn (Mesfioua),EHA,geography
+Amm,place,Ammln,AA,"tribusdumaroc.free.fr Souss map (centroid 29.69,-8.97)"
+Ašt,place,Aštukn (Achtouken),SP,"tribusdumaroc.free.fr Souss map (centroid 30.00,-9.29)"
+Taznakhte,place,Taznakhte,EHA,geography
+Imdlawn,place,Imdlawn,WHA,Dell & Elmedlaoui 2002 §1.6 n.23: Imdlawn valley in the Seksawa area (Berque's map); wikimapia 30.84N 8.66W
+Iġʷjdamn,place,Ghoujdama,WHA,Stroomer bibliography (Amahan: Haut-Atlas occidental)
+Seksawa,place,Seksawa,WHA,geography
+Agadir,place,Agadir,SP,geography
+Igliwa,place,Glaoua,EHA,geography
+"Agadir, Essaouira",place,Agadir/Essaouira,SP|WHA,geography
+Ghighaya,place,Ghighaya,EHA,geography
+Tafraout,place,Tafraout,AA,"tribusdumaroc.free.fr Souss map (centroid 29.73,-8.96)"
+Iḥaḥan,place,Haha,WHA,geography
+Ayt Baʕmran,place,Ait Baamrane,AA,geography
+Baʕam,place,Ait Baamrane,AA,geography
+Aks,place,Aksimn,SP,"tribusdumaroc.free.fr Souss map (centroid 30.34,-9.52)"
+Amanuz,place,Amanouz,AA,geography - check
+Fonds Roux,place,,GEN,no place given
+Ayt Ṣwab,place,Ait Souab,AA,geography
+Tazerwalt,place,Tazerwalt,AA,geography
+Ida Umḥmud,place,Ida ou Mahmoud,WHA,geography - check
+Essaouira,place,Essaouira,WHA,geography
+Br,place,Ayt Brayyim,AA,Stroomer 2003 (Köppe blurb): Ayt Brayyim and Lakhsas 'south of Agadir in the Tiznit area'
+Imi n Tanout,place,Imi n Tanout,WHA,geography
+Ida Uzddut,place,Ida ou Zeddout,AA,"tribusdumaroc.free.fr Souss map (centroid 30.20,-8.51)"
+Tafingoult,place,Tafingoult,WHA,geography - check
+Imlil,place,Imlil,EHA,geography
+Ida Uziki,place,Ida ou Ziki,AA,"tribusdumaroc.free.fr Souss map (centroid 30.04,-8.57)"
+Tidili,place,Tidili,EHA,geography - check
+Aglou,place,Aglou,AA,geography (Tiznit coast)
+Aglu,place,Aglou,AA,geography (Tiznit coast)
+Aït Ourir,place,Ait Ourir,EHA,geography
+Sous,place,Sous,GEN,regional label only
+Tlit,place,Tlit,?,check
+Ida Ugniḍif,place,Ida ou Gnidif,AA,geography
+Isaffn,place,Ayt Isaffn,AA,"tribusdumaroc.free.fr Souss map (centroid 29.76,-8.55)"
+Ayt Isaffn,place,Ayt Isaffn,AA,"tribusdumaroc.free.fr Souss map (centroid 29.76,-8.55)"
+Ifni,place,Ifni,AA,geography
+judéo-berbère Taroudant,place,Taroudant (Jewish Berber),SP,geography; Jewish variety - check
+Ida Uknsus,place,Ida ou Kensous,AA,"tribusdumaroc.free.fr Souss map (centroid 30.04,-8.41)"
+Inzgan,place,Inezgane,SP,geography
+Aoulouz,place,Aoulouz,SP,geography (Souss valley)
+Asni,place,Asni,EHA,geography
+Seml,place,Ida ou Semlal,AA,geography
+Demsira,place,Demsira,WHA,geography - check
+Anti-Atlas,place,,AA,regional label
+Mejjate,place,Mejjate,AA,geography - check
+Bou Izakarn,place,Bou Izakarn,AA,geography
+Oued Noun,place,Oued Noun,AA,geography (south) - check
+Mtugga,place,Mtouga,WHA,geography
+Taroudant,place,Taroudant,SP,geography
+Argana,place,Argana,WHA,geography
+Tiyout,place,Tiyout,SP,geography - check
+Haut-Atlas occidental,place,,WHA,regional label
+Haut-Atlas oriental,place,,EHA,regional label
+Sirwa,place,Siroua,EHA,geography
+Ida Ultit,place,Ida Oultit,AA,"tribusdumaroc.free.fr Souss map (centroid 29.66,-9.40)"
+DV,siglum,Aksimen + Ida Usemlal,SP|AA,Stroomer bibliography
+DT,siglum,Aksimen + Ayt u Grsif (Ida Usemlal),SP|AA,Stroomer bibliography
+ASP,siglum,Aštuken (Biougra),SP,Stroomer bibliography
+DO,siglum,Souss coast (marine lexicon),SP,Stroomer bibliography
+EM,siglum,El Mountassir 2003,SP,check: his 1989 thesis is Inezgane
+M,siglum,El Mountassir 1989 (Inezgane),SP,Stroomer bibliography
+J,siglum,Jordan 1934 (compiled from Destaing etc.),GEN,Stroomer bibliography
+L,siglum,Laoust 1921 (Sous + High + Anti-Atlas),GEN,Stroomer bibliography
+BB,siglum,Bounfour & Boumalk 2001,GEN,no variety given
+SG,siglum,Saporta & Galand 1973,GEN,no variety given
+GP,siglum,Galand-Pernet 1972 (poems),GEN,no variety given
+HH,siglum,Horiuchi & al-Hachimi 2000 (Sud-ouest),GEN,no variety given
+CO,siglum,Colin (Moroccan Arabic dictionary),EXCL,not Tashlhiyt
+EB,siglum,Encyclopédie berbère,GEN,
+Nakano,author,Nakano (Anti-Atlas texts),AA,Stroomer bibliography
+Nakano & Cooper,author,Nakano & Cooper,AA,check
+El Alaoui,author,Idaw Martini,AA,Stroomer bibliography
+"El Alaoui, EB XXXI",author,Idaw Martini,AA,check
+Stumme,author,Tazerwalt,AA,Stroomer bibliography (1894-1899 Tazerwalt) - check later works
+El Mountassir,author,Inezgane / Achtouken,SP,Stroomer bibliography
+Amahan,author,Ghoujdama,WHA,Stroomer bibliography
+Sabir,author,Agadir,SP,Stroomer bibliography
+El Aouani,author,Agadir,SP,Stroomer bibliography
+Azizi,author,Grand Agadir,SP,Stroomer bibliography
+Ropars I,author,Igherm archive incl. Destaing/Laoust/Jordan,GEN,Stroomer bibliography (compilation)
+Ropars II,author,same,GEN,same
+Ropars III,author,same,GEN,same
+Ammeln,place,Ammln,AA,"tribusdumaroc.free.fr Souss map (centroid 29.69,-8.97)"
+Ammln,place,Ammln,AA,"tribusdumaroc.free.fr Souss map (centroid 29.69,-8.97)"
+AntiAtlas,place,,AA,regional label
+Ida Ggʷniḍif,place,Ida ou Gnidif,AA,geography
+Massa,place,Massa,SP,"tribusdumaroc.free.fr Souss map (centroid 29.95,-9.62)"
+Ourika,place,Ourika,EHA,geography
+Ouirgane,place,Ouirgane,EHA,geography
+Warzazat,place,Ouarzazate,EHA,geography
+Haut-Atlas,place,,GEN,regional label
+judéoberbère Taroudant,place,Taroudant (Jewish Berber),SP,geography; Jewish variety - check
+néol.,place,,GEN,neologism
+Indawzal,place,Indaouzal,AA,"tribusdumaroc.free.fr Souss map (centroid 30.34,-8.18)"
+Indouzal,place,Indouzal,AA,"tribusdumaroc.free.fr Souss map (centroid 30.18,-8.67)"

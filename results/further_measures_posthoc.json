@@ -1,0 +1,868 @@
+{
+ "note": "Exploratory measures added after the tests had been run. Not tests.",
+ "R1_accuracy_kappa_cv": {
+  "3-way": {
+   "majority_accuracy": 0.5606,
+   "levels": {
+    "consonant_count": {
+     "macro_f1": 0.3448,
+     "accuracy": 0.5575,
+     "accuracy_sd": 0.0042,
+     "kappa": 0.0786
+    },
+    "abstract_cv": {
+     "macro_f1": 0.528,
+     "accuracy": 0.6329,
+     "accuracy_sd": 0.004,
+     "kappa": 0.3097
+    },
+    "vocalised": {
+     "macro_f1": 0.6663,
+     "accuracy": 0.7463,
+     "accuracy_sd": 0.0039,
+     "kappa": 0.5531
+    },
+    "melody": {
+     "macro_f1": 0.5524,
+     "accuracy": 0.6968,
+     "accuracy_sd": 0.0008,
+     "kappa": 0.4303
+    },
+    "last_vowel": {
+     "macro_f1": 0.4696,
+     "accuracy": 0.6724,
+     "accuracy_sd": 0.0,
+     "kappa": 0.375
+    },
+    "edge2": {
+     "macro_f1": 0.4886,
+     "accuracy": 0.6922,
+     "accuracy_sd": 0.0014,
+     "kappa": 0.4327
+    },
+    "edge3": {
+     "macro_f1": 0.5692,
+     "accuracy": 0.7037,
+     "accuracy_sd": 0.0038,
+     "kappa": 0.4637
+    },
+    "edge4": {
+     "macro_f1": 0.6742,
+     "accuracy": 0.7461,
+     "accuracy_sd": 0.0037,
+     "kappa": 0.5602
+    }
+   },
+   "vocalised_minus_last_vowel": {
+    "accuracy_mean": 0.0739,
+    "accuracy_share_positive": 1.0,
+    "kappa_mean": 0.1781,
+    "kappa_share_positive": 1.0
+   },
+   "kappa_winner_counts": {
+    "vocalised": 100
+   },
+   "accuracy_winner_counts": {
+    "vocalised": 100
+   }
+  },
+  "External": {
+   "majority_accuracy": 0.5606,
+   "levels": {
+    "consonant_count": {
+     "macro_f1": 0.4744,
+     "accuracy": 0.5763,
+     "accuracy_sd": 0.0018,
+     "kappa": 0.0667
+    },
+    "abstract_cv": {
+     "macro_f1": 0.662,
+     "accuracy": 0.6816,
+     "accuracy_sd": 0.0048,
+     "kappa": 0.3341
+    },
+    "vocalised": {
+     "macro_f1": 0.7972,
+     "accuracy": 0.8014,
+     "accuracy_sd": 0.0037,
+     "kappa": 0.5946
+    },
+    "melody": {
+     "macro_f1": 0.756,
+     "accuracy": 0.7569,
+     "accuracy_sd": 0.0022,
+     "kappa": 0.5138
+    },
+    "last_vowel": {
+     "macro_f1": 0.6987,
+     "accuracy": 0.7192,
+     "accuracy_sd": 0.0,
+     "kappa": 0.4097
+    },
+    "edge2": {
+     "macro_f1": 0.774,
+     "accuracy": 0.7748,
+     "accuracy_sd": 0.0024,
+     "kappa": 0.5497
+    },
+    "edge3": {
+     "macro_f1": 0.7851,
+     "accuracy": 0.7862,
+     "accuracy_sd": 0.0021,
+     "kappa": 0.5712
+    },
+    "edge4": {
+     "macro_f1": 0.7993,
+     "accuracy": 0.8017,
+     "accuracy_sd": 0.0036,
+     "kappa": 0.5987
+    }
+   },
+   "vocalised_minus_last_vowel": {
+    "accuracy_mean": 0.0822,
+    "accuracy_share_positive": 1.0,
+    "kappa_mean": 0.1848,
+    "kappa_share_positive": 1.0
+   },
+   "kappa_winner_counts": {
+    "vocalised": 100
+   },
+   "accuracy_winner_counts": {
+    "vocalised": 100
+   }
+  }
+ },
+ "R2_out_of_sample": {
+  "3-way": {
+   "n": 2643,
+   "majority_accuracy": 0.6084,
+   "levels": {
+    "consonant_count": {
+     "macro_f1": 0.327,
+     "accuracy": 0.5925,
+     "kappa": 0.063
+    },
+    "abstract_cv": {
+     "macro_f1": 0.4564,
+     "accuracy": 0.6179,
+     "kappa": 0.2181
+    },
+    "vocalised": {
+     "macro_f1": 0.5614,
+     "accuracy": 0.6606,
+     "kappa": 0.3772
+    },
+    "melody": {
+     "macro_f1": 0.518,
+     "accuracy": 0.6674,
+     "kappa": 0.3605
+    },
+    "last_vowel": {
+     "macro_f1": 0.4477,
+     "accuracy": 0.6519,
+     "kappa": 0.3249
+    },
+    "edge2": {
+     "macro_f1": 0.4404,
+     "accuracy": 0.6375,
+     "kappa": 0.3222
+    },
+    "edge3": {
+     "macro_f1": 0.4952,
+     "accuracy": 0.6496,
+     "kappa": 0.3416
+    },
+    "edge4": {
+     "macro_f1": 0.5579,
+     "accuracy": 0.6462,
+     "kappa": 0.3737
+    }
+   },
+   "differences": {
+    "vocalised - last_vowel": {
+     "corrected_f1_diff": 0.0845,
+     "ci95": [
+      0.0637,
+      0.105
+     ],
+     "kappa_diff": 0.0523,
+     "kappa_ci95": [
+      0.0214,
+      0.0848
+     ]
+    },
+    "vocalised - abstract_cv": {
+     "corrected_f1_diff": 0.0959,
+     "ci95": [
+      0.0745,
+      0.117
+     ],
+     "kappa_diff": 0.1591,
+     "kappa_ci95": [
+      0.1275,
+      0.1907
+     ]
+    },
+    "last_vowel - abstract_cv": {
+     "corrected_f1_diff": 0.0113,
+     "ci95": [
+      -0.0141,
+      0.0366
+     ],
+     "kappa_diff": 0.1068,
+     "kappa_ci95": [
+      0.0649,
+      0.147
+     ]
+    }
+   }
+  },
+  "External": {
+   "n": 2643,
+   "majority_accuracy": 0.6084,
+   "levels": {
+    "consonant_count": {
+     "macro_f1": 0.4745,
+     "accuracy": 0.6118,
+     "kappa": 0.0593
+    },
+    "abstract_cv": {
+     "macro_f1": 0.632,
+     "accuracy": 0.6705,
+     "kappa": 0.2732
+    },
+    "vocalised": {
+     "macro_f1": 0.7033,
+     "accuracy": 0.7185,
+     "kappa": 0.4066
+    },
+    "melody": {
+     "macro_f1": 0.6863,
+     "accuracy": 0.6897,
+     "kappa": 0.3805
+    },
+    "last_vowel": {
+     "macro_f1": 0.6773,
+     "accuracy": 0.703,
+     "kappa": 0.3575
+    },
+    "edge2": {
+     "macro_f1": 0.6946,
+     "accuracy": 0.6977,
+     "kappa": 0.3974
+    },
+    "edge3": {
+     "macro_f1": 0.7062,
+     "accuracy": 0.7087,
+     "kappa": 0.4216
+    },
+    "edge4": {
+     "macro_f1": 0.7018,
+     "accuracy": 0.7098,
+     "kappa": 0.4054
+    }
+   },
+   "differences": {
+    "vocalised - last_vowel": {
+     "corrected_f1_diff": 0.0237,
+     "ci95": [
+      0.0046,
+      0.0429
+     ],
+     "kappa_diff": 0.049,
+     "kappa_ci95": [
+      0.0111,
+      0.0868
+     ]
+    },
+    "vocalised - abstract_cv": {
+     "corrected_f1_diff": 0.0642,
+     "ci95": [
+      0.0449,
+      0.0825
+     ],
+     "kappa_diff": 0.1333,
+     "kappa_ci95": [
+      0.0962,
+      0.1687
+     ]
+    },
+    "last_vowel - abstract_cv": {
+     "corrected_f1_diff": 0.0404,
+     "ci95": [
+      0.0139,
+      0.0648
+     ],
+     "kappa_diff": 0.0843,
+     "kappa_ci95": [
+      0.032,
+      0.1305
+     ]
+    }
+   }
+  }
+ },
+ "R3_suffix": {
+  "database": {
+   "by_last_vowel": {
+    "a": {
+     "n": 404,
+     "suffixed": 367,
+     "external": 334,
+     "external_share_of_suffixed": 0.9101
+    },
+    "i": {
+     "n": 329,
+     "suffixed": 266,
+     "external": 179,
+     "external_share_of_suffixed": 0.6729
+    },
+    "u": {
+     "n": 230,
+     "suffixed": 80,
+     "external": 53,
+     "external_share_of_suffixed": 0.6625
+    },
+    "none": {
+     "n": 84,
+     "suffixed": 43,
+     "external": 21,
+     "external_share_of_suffixed": 0.4884
+    }
+   },
+   "suffix_present_a_vs_u": {
+    "table": [
+     [
+      367,
+      37
+     ],
+     [
+      80,
+      150
+     ]
+    ],
+    "OR": 18.598,
+    "p_one_sided": 2.0763556531895864e-50
+   },
+   "suffix_present_i_vs_u": {
+    "table": [
+     [
+      266,
+      63
+     ],
+     [
+      80,
+      150
+     ]
+    ],
+    "OR": 7.9167,
+    "p_one_sided": 9.647369137664951e-29
+   },
+   "external_i_vs_u": {
+    "table": [
+     [
+      179,
+      150
+     ],
+     [
+      53,
+      177
+     ]
+    ],
+    "OR": 3.9853,
+    "p_one_sided": 4.754945741238186e-14
+   },
+   "external_among_suffixed_i_vs_u": {
+    "table": [
+     [
+      179,
+      87
+     ],
+     [
+      53,
+      27
+     ]
+    ],
+    "OR": 1.0481,
+    "p_one_sided": 0.48136486946007206
+   }
+  },
+  "stroomer_new": {
+   "by_last_vowel": {
+    "a": {
+     "n": 885,
+     "suffixed": 856,
+     "external": 749,
+     "external_share_of_suffixed": 0.875
+    },
+    "i": {
+     "n": 896,
+     "suffixed": 743,
+     "external": 553,
+     "external_share_of_suffixed": 0.7443
+    },
+    "u": {
+     "n": 644,
+     "suffixed": 297,
+     "external": 215,
+     "external_share_of_suffixed": 0.7239
+    },
+    "none": {
+     "n": 218,
+     "suffixed": 144,
+     "external": 91,
+     "external_share_of_suffixed": 0.6319
+    }
+   },
+   "suffix_present_a_vs_u": {
+    "table": [
+     [
+      856,
+      29
+     ],
+     [
+      297,
+      347
+     ]
+    ],
+    "OR": 34.4865,
+    "p_one_sided": 1.1763530131321853e-123
+   },
+   "suffix_present_i_vs_u": {
+    "table": [
+     [
+      743,
+      153
+     ],
+     [
+      297,
+      347
+     ]
+    ],
+    "OR": 5.6738,
+    "p_one_sided": 1.2512473318655928e-52
+   },
+   "external_i_vs_u": {
+    "table": [
+     [
+      553,
+      343
+     ],
+     [
+      215,
+      429
+     ]
+    ],
+    "OR": 3.217,
+    "p_one_sided": 1.9391622358947355e-28
+   },
+   "external_among_suffixed_i_vs_u": {
+    "table": [
+     [
+      553,
+      190
+     ],
+     [
+      215,
+      82
+     ]
+    ],
+    "OR": 1.1101,
+    "p_one_sided": 0.27406988352665607
+   }
+  },
+  "adnor_new": {
+   "by_last_vowel": {
+    "a": {
+     "n": 152,
+     "suffixed": 151,
+     "external": 134,
+     "external_share_of_suffixed": 0.8874
+    },
+    "i": {
+     "n": 114,
+     "suffixed": 101,
+     "external": 91,
+     "external_share_of_suffixed": 0.901
+    },
+    "u": {
+     "n": 72,
+     "suffixed": 54,
+     "external": 44,
+     "external_share_of_suffixed": 0.8148
+    },
+    "none": {
+     "n": 10,
+     "suffixed": 6,
+     "external": 3,
+     "external_share_of_suffixed": 0.5
+    }
+   },
+   "suffix_present_a_vs_u": {
+    "table": [
+     [
+      151,
+      1
+     ],
+     [
+      54,
+      18
+     ]
+    ],
+    "OR": 50.3333,
+    "p_one_sided": 3.790259886630046e-09
+   },
+   "suffix_present_i_vs_u": {
+    "table": [
+     [
+      101,
+      13
+     ],
+     [
+      54,
+      18
+     ]
+    ],
+    "OR": 2.5897,
+    "p_one_sided": 0.01393496197532276
+   },
+   "external_i_vs_u": {
+    "table": [
+     [
+      91,
+      23
+     ],
+     [
+      44,
+      28
+     ]
+    ],
+    "OR": 2.5178,
+    "p_one_sided": 0.004669773286699822
+   },
+   "external_among_suffixed_i_vs_u": {
+    "table": [
+     [
+      91,
+      10
+     ],
+     [
+      44,
+      10
+     ]
+    ],
+    "OR": 2.0682,
+    "p_one_sided": 0.10290999131891232
+   }
+  }
+ },
+ "R6_test4": {
+  "main": {
+   "strata": {
+    "a": [
+     [
+      89,
+      8
+     ],
+     [
+      401,
+      47
+     ]
+    ],
+    "i": [
+     [
+      43,
+      14
+     ],
+     [
+      299,
+      172
+     ]
+    ],
+    "none": [
+     [
+      30,
+      7
+     ],
+     [
+      24,
+      79
+     ]
+    ],
+    "u": [
+     [
+      37,
+      93
+     ],
+     [
+      104,
+      235
+     ]
+    ]
+   },
+   "per_stratum": {
+    "a": {
+     "table": [
+      [
+       89,
+       8
+      ],
+      [
+       401,
+       47
+      ]
+     ],
+     "OR": 1.3039,
+     "p_one_sided": 0.32518922645215814
+    },
+    "i": {
+     "table": [
+      [
+       43,
+       14
+      ],
+      [
+       299,
+       172
+      ]
+     ],
+     "OR": 1.7668,
+     "p_one_sided": 0.04822430427214235
+    },
+    "none": {
+     "table": [
+      [
+       30,
+       7
+      ],
+      [
+       24,
+       79
+      ]
+     ],
+     "OR": 14.1071,
+     "p_one_sided": 8.176485844813301e-10
+    },
+    "u": {
+     "table": [
+      [
+       37,
+       93
+      ],
+      [
+       104,
+       235
+      ]
+     ],
+     "OR": 0.899,
+     "p_one_sided": 0.7178629148984333
+    }
+   },
+   "breslow_day_tarone": {
+    "chi2": 30.9818,
+    "p": 8.575897675333621e-07
+   },
+   "cmh_all": {
+    "OR": 1.6,
+    "p_one_sided": 0.0008836925093264059
+   },
+   "cmh_without_vowelless": {
+    "OR_MH": 1.17,
+    "z": 0.85,
+    "p": 0.19768193059876005
+   },
+   "cmh_a_i_only": {
+    "OR_MH": 1.57,
+    "z": 1.696,
+    "p": 0.04492575259225118
+   },
+   "cmh_without_vowelless_two_sided": {
+    "OR_MH": 1.17,
+    "z": 0.85,
+    "p": 0.3953638611975201
+   }
+  },
+  "robust": {
+   "strata": {
+    "a": [
+     [
+      89,
+      8
+     ],
+     [
+      403,
+      45
+     ]
+    ],
+    "i": [
+     [
+      43,
+      14
+     ],
+     [
+      299,
+      172
+     ]
+    ],
+    "none": [
+     [
+      32,
+      5
+     ],
+     [
+      53,
+      50
+     ]
+    ],
+    "u": [
+     [
+      37,
+      93
+     ],
+     [
+      116,
+      223
+     ]
+    ]
+   },
+   "per_stratum": {
+    "a": {
+     "table": [
+      [
+       89,
+       8
+      ],
+      [
+       403,
+       45
+      ]
+     ],
+     "OR": 1.2422,
+     "p_one_sided": 0.37349275639626034
+    },
+    "i": {
+     "table": [
+      [
+       43,
+       14
+      ],
+      [
+       299,
+       172
+      ]
+     ],
+     "OR": 1.7668,
+     "p_one_sided": 0.04822430427214235
+    },
+    "none": {
+     "table": [
+      [
+       32,
+       5
+      ],
+      [
+       53,
+       50
+      ]
+     ],
+     "OR": 6.0377,
+     "p_one_sided": 0.00010387589202541362
+    },
+    "u": {
+     "table": [
+      [
+       37,
+       93
+      ],
+      [
+       116,
+       223
+      ]
+     ],
+     "OR": 0.7648,
+     "p_one_sided": 0.9040127021434804
+    }
+   },
+   "breslow_day_tarone": {
+    "chi2": 16.3578,
+    "p": 0.0009576612004611462
+   },
+   "cmh_all": {
+    "OR": 1.3,
+    "p_one_sided": 0.050027680721368095
+   },
+   "cmh_without_vowelless": {
+    "OR_MH": 1.06,
+    "z": 0.256,
+    "p": 0.3991219440760886
+   },
+   "cmh_a_i_only": {
+    "OR_MH": 1.54,
+    "z": 1.624,
+    "p": 0.052146381902784866
+   },
+   "cmh_without_vowelless_two_sided": {
+    "OR_MH": 1.06,
+    "z": 0.256,
+    "p": 0.7982438881521772
+   }
+  },
+  "test3_database": {
+   "strata": {
+    "a": [
+     [
+      110,
+      2
+     ],
+     [
+      224,
+      68
+     ]
+    ],
+    "i": [
+     [
+      36,
+      16
+     ],
+     [
+      143,
+      134
+     ]
+    ],
+    "none": [
+     [
+      6,
+      5
+     ],
+     [
+      15,
+      58
+     ]
+    ],
+    "u": [
+     [
+      26,
+      45
+     ],
+     [
+      27,
+      132
+     ]
+    ]
+   },
+   "OR_MH": 3.67,
+   "z": 6.521,
+   "p": 3.487943267543869e-11,
+   "confirmed": true
+  }
+ },
+ "R8_theme_length": {
+  "n": 1047,
+  "last_four_is_whole_theme": 0.3859,
+  "whole_but_one": 0.467
+ },
+ "vowelless_am_an": {
+  "n": 37,
+  "external_main": 30
+ }
+}

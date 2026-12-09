@@ -1,0 +1,151 @@
+{
+ "n_all": 591,
+ "n_new": 348,
+ "n_shared": 243,
+ "primary (nouns not in the database)": {
+  "Test 1": {
+   "table": [
+    [
+     133,
+     19
+    ],
+    [
+     37,
+     35
+    ]
+   ],
+   "n_group": 152,
+   "n_rest": 72,
+   "rate_group": 0.875,
+   "rate_rest": 0.5138888888888888,
+   "p_one_sided": 1.0901325443757355e-08,
+   "odds_ratio": 6.621621621621622,
+   "or_95ci": [
+    3.3991442338074944,
+    12.899091619543825
+   ],
+   "minimum_met": true,
+   "holm_significant": true,
+   "verdict": "confirmed"
+  },
+  "plural_type_by_last_vowel": {
+   "a": {
+    "External": 133,
+    "Internal": 1,
+    "Mixed": 18
+   },
+   "i": {
+    "External": 85,
+    "Internal": 13,
+    "Mixed": 16
+   },
+   "none": {
+    "External": 2,
+    "Internal": 4,
+    "Mixed": 4
+   },
+   "u": {
+    "External": 37,
+    "Internal": 18,
+    "Mixed": 17
+   }
+  }
+ },
+ "secondary: all nouns": {
+  "Test 1": {
+   "table": [
+    [
+     215,
+     33
+    ],
+    [
+     57,
+     72
+    ]
+   ],
+   "n_group": 248,
+   "n_rest": 129,
+   "rate_group": 0.8669354838709677,
+   "rate_rest": 0.4418604651162791,
+   "p_one_sided": 8.976675117948034e-18,
+   "odds_ratio": 8.229665071770334,
+   "or_95ci": [
+    4.9666600525954925,
+    13.636404842752109
+   ]
+  },
+  "plural_type_by_last_vowel": {
+   "a": {
+    "External": 215,
+    "Internal": 6,
+    "Mixed": 27
+   },
+   "i": {
+    "External": 132,
+    "Internal": 21,
+    "Mixed": 36
+   },
+   "none": {
+    "External": 4,
+    "Internal": 7,
+    "Mixed": 14
+   },
+   "u": {
+    "External": 57,
+    "Internal": 44,
+    "Mixed": 28
+   }
+  }
+ },
+ "secondary: shared nouns": {
+  "Test 1": {
+   "table": [
+    [
+     82,
+     14
+    ],
+    [
+     20,
+     37
+    ]
+   ],
+   "n_group": 96,
+   "n_rest": 57,
+   "rate_group": 0.8541666666666666,
+   "rate_rest": 0.3508771929824561,
+   "p_one_sided": 2.359179034022859e-10,
+   "odds_ratio": 10.835714285714285,
+   "or_95ci": [
+    4.939525850305861,
+    23.770035351543374
+   ]
+  },
+  "plural_type_by_last_vowel": {
+   "a": {
+    "External": 82,
+    "Internal": 5,
+    "Mixed": 9
+   },
+   "i": {
+    "External": 47,
+    "Internal": 8,
+    "Mixed": 20
+   },
+   "none": {
+    "External": 2,
+    "Internal": 3,
+    "Mixed": 10
+   },
+   "u": {
+    "External": 20,
+    "Internal": 26,
+    "Mixed": 11
+   }
+  }
+ },
+ "secondary: External yes/no from last vowel (new nouns)": {
+  "macro_f1": 0.5025987525987525,
+  "accuracy": 0.7471264367816092,
+  "majority_rate": 0.7385057471264368
+ }
+}

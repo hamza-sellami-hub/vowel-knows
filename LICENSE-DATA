@@ -1,0 +1,11 @@
+The files in data/ and results/ are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/, with the following exceptions:
+
+- data/adnor/adnor_raw.csv and data/adnor/adnor_annotated.csv contain forms and glosses transcribed from
+  Adnor (2004), An electronic Tashlhit-English dictionary (prototype), doctoral dissertation, Mohammed V University,
+  Rabat. The transcription and annotation are licensed under CC BY 4.0; the forms and glosses remain the work of
+  their author, and use of them should cite Adnor (2004).
+- data/database_changes.csv records changes to the database of Alderete et al. (2025),
+  https://github.com/aldo-git-bit/predicting-tashlhiyt-plural; the database itself is not redistributed here.
+
+Copyright (c) 2026 Hamza Sellami. Code is licensed separately under the MIT License (LICENSE).

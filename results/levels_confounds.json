@@ -1,0 +1,2419 @@
+{
+ "n_database": 1047,
+ "n_adnor_new": 348,
+ "n_stroomer_new": 2643,
+ "coding_counts": {
+  "old": {
+   "External": 566,
+   "Internal": 291,
+   "Mixed": 190
+  },
+  "main": {
+   "External": 587,
+   "Internal": 291,
+   "Mixed": 169
+  },
+  "robust": {
+   "External": 612,
+   "Internal": 291,
+   "Mixed": 144
+  }
+ },
+ "A1_A2_A4": {
+  "main | 3-way": {
+   "chance": {
+    "baseline": 0.23949408404732764,
+    "consonant_count": 0.24181913348013506,
+    "abstract_cv": 0.264467761346013,
+    "vocalised": 0.2880637449118569,
+    "melody": 0.2456485504401053,
+    "last_vowel": 0.2395937917502745,
+    "edge2": 0.24087233037516526,
+    "edge3": 0.24900741049254585,
+    "edge4": 0.26697569819554307,
+    "_q95": {
+     "baseline": 0.23949408404732764,
+     "consonant_count": 0.2551469897644297,
+     "abstract_cv": 0.2906298133006827,
+     "vocalised": 0.31496620653735996,
+     "melody": 0.2682784172957851,
+     "last_vowel": 0.23949408404732764,
+     "edge2": 0.2409846815859085,
+     "edge3": 0.2714451494406412,
+     "edge4": 0.29347056449346154
+    },
+    "_max": {
+     "baseline": 0.23949408404732764,
+     "consonant_count": 0.2813506909153818,
+     "abstract_cv": 0.3067892853788286,
+     "vocalised": 0.32736802112565877,
+     "melody": 0.27921464276531044,
+     "last_vowel": 0.2516568614820858,
+     "edge2": 0.29140276905594925,
+     "edge3": 0.29987789987789987,
+     "edge4": 0.30729473978990424
+    }
+   },
+   "summary": {
+    "baseline": {
+     "raw_mean": 0.2395,
+     "raw_sd": 0.0,
+     "raw_min": 0.2395,
+     "raw_max": 0.2395,
+     "chance": 0.2395,
+     "chance_q95": 0.2395,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.3448,
+     "raw_sd": 0.0117,
+     "raw_min": 0.3169,
+     "raw_max": 0.3652,
+     "chance": 0.2418,
+     "chance_q95": 0.2551,
+     "corrected_mean": 0.103
+    },
+    "abstract_cv": {
+     "raw_mean": 0.528,
+     "raw_sd": 0.0052,
+     "raw_min": 0.5107,
+     "raw_max": 0.5423,
+     "chance": 0.2645,
+     "chance_q95": 0.2906,
+     "corrected_mean": 0.2636
+    },
+    "vocalised": {
+     "raw_mean": 0.6663,
+     "raw_sd": 0.0069,
+     "raw_min": 0.6448,
+     "raw_max": 0.682,
+     "chance": 0.2881,
+     "chance_q95": 0.315,
+     "corrected_mean": 0.3783
+    },
+    "melody": {
+     "raw_mean": 0.5524,
+     "raw_sd": 0.0009,
+     "raw_min": 0.5495,
+     "raw_max": 0.5529,
+     "chance": 0.2456,
+     "chance_q95": 0.2683,
+     "corrected_mean": 0.3067
+    },
+    "last_vowel": {
+     "raw_mean": 0.4696,
+     "raw_sd": 0.0,
+     "raw_min": 0.4696,
+     "raw_max": 0.4696,
+     "chance": 0.2396,
+     "chance_q95": 0.2395,
+     "corrected_mean": 0.23
+    },
+    "wins": {
+     "vocalised": 100
+    },
+    "stable_winner": "vocalised",
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "all_levels": {
+    "baseline": {
+     "raw_mean": 0.2395,
+     "raw_sd": 0.0,
+     "raw_min": 0.2395,
+     "raw_max": 0.2395,
+     "chance": 0.2395,
+     "chance_q95": 0.2395,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.3448,
+     "raw_sd": 0.0117,
+     "raw_min": 0.3169,
+     "raw_max": 0.3652,
+     "chance": 0.2418,
+     "chance_q95": 0.2551,
+     "corrected_mean": 0.103
+    },
+    "abstract_cv": {
+     "raw_mean": 0.528,
+     "raw_sd": 0.0052,
+     "raw_min": 0.5107,
+     "raw_max": 0.5423,
+     "chance": 0.2645,
+     "chance_q95": 0.2906,
+     "corrected_mean": 0.2636
+    },
+    "vocalised": {
+     "raw_mean": 0.6663,
+     "raw_sd": 0.0069,
+     "raw_min": 0.6448,
+     "raw_max": 0.682,
+     "chance": 0.2881,
+     "chance_q95": 0.315,
+     "corrected_mean": 0.3783
+    },
+    "melody": {
+     "raw_mean": 0.5524,
+     "raw_sd": 0.0009,
+     "raw_min": 0.5495,
+     "raw_max": 0.5529,
+     "chance": 0.2456,
+     "chance_q95": 0.2683,
+     "corrected_mean": 0.3067
+    },
+    "last_vowel": {
+     "raw_mean": 0.4696,
+     "raw_sd": 0.0,
+     "raw_min": 0.4696,
+     "raw_max": 0.4696,
+     "chance": 0.2396,
+     "chance_q95": 0.2395,
+     "corrected_mean": 0.23
+    },
+    "edge2": {
+     "raw_mean": 0.4886,
+     "raw_sd": 0.0004,
+     "raw_min": 0.4858,
+     "raw_max": 0.4901,
+     "chance": 0.2409,
+     "chance_q95": 0.241,
+     "corrected_mean": 0.2477
+    },
+    "edge3": {
+     "raw_mean": 0.5692,
+     "raw_sd": 0.0035,
+     "raw_min": 0.559,
+     "raw_max": 0.5769,
+     "chance": 0.249,
+     "chance_q95": 0.2714,
+     "corrected_mean": 0.3202
+    },
+    "edge4": {
+     "raw_mean": 0.6742,
+     "raw_sd": 0.006,
+     "raw_min": 0.6546,
+     "raw_max": 0.6872,
+     "chance": 0.267,
+     "chance_q95": 0.2935,
+     "corrected_mean": 0.4073
+    },
+    "wins": {
+     "edge4": 100
+    },
+    "stable_winner": "edge4",
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel",
+     "edge2",
+     "edge3",
+     "edge4"
+    ]
+   },
+   "vocalised_minus": {
+    "consonant_count": {
+     "mean": 0.2752,
+     "min": 0.2448,
+     "max": 0.3072,
+     "share_positive": 1.0
+    },
+    "abstract_cv": {
+     "mean": 0.1147,
+     "min": 0.0982,
+     "max": 0.1355,
+     "share_positive": 1.0
+    },
+    "melody": {
+     "mean": 0.0715,
+     "min": 0.0495,
+     "max": 0.0867,
+     "share_positive": 1.0
+    },
+    "last_vowel": {
+     "mean": 0.1483,
+     "min": 0.1268,
+     "max": 0.164,
+     "share_positive": 1.0
+    },
+    "edge2": {
+     "mean": 0.1305,
+     "min": 0.1089,
+     "max": 0.1461,
+     "share_positive": 1.0
+    },
+    "edge3": {
+     "mean": 0.0581,
+     "min": 0.0401,
+     "max": 0.0734,
+     "share_positive": 1.0
+    },
+    "edge4": {
+     "mean": -0.029,
+     "min": -0.0444,
+     "max": -0.0152,
+     "share_positive": 0.0
+    }
+   },
+   "last_vowel_share_of_vocalised_gain": 0.608,
+   "A4": {
+    "consonant_count": {
+     "U": 0.0589,
+     "kappa": 0.0786
+    },
+    "abstract_cv": {
+     "U": 0.1362,
+     "kappa": 0.3097
+    },
+    "vocalised": {
+     "U": 0.3485,
+     "kappa": 0.5531
+    },
+    "melody": {
+     "U": 0.2046,
+     "kappa": 0.4303
+    },
+    "last_vowel": {
+     "U": 0.1594,
+     "kappa": 0.375
+    },
+    "edge2": {
+     "U": 0.247,
+     "kappa": 0.4327
+    },
+    "edge3": {
+     "U": 0.2755,
+     "kappa": 0.4637
+    },
+    "edge4": {
+     "U": 0.3271,
+     "kappa": 0.5602
+    }
+   }
+  },
+  "main | External": {
+   "chance": {
+    "baseline": 0.3592411260709914,
+    "consonant_count": 0.38192151408931774,
+    "abstract_cv": 0.44949167212997165,
+    "vocalised": 0.46884211863565073,
+    "melody": 0.4142146674194499,
+    "last_vowel": 0.370991353740138,
+    "edge2": 0.39312678843020854,
+    "edge3": 0.4159277879703477,
+    "edge4": 0.4478715017921842,
+    "_q95": {
+     "baseline": 0.35924112607099146,
+     "consonant_count": 0.4459947152593939,
+     "abstract_cv": 0.4957690560414361,
+     "vocalised": 0.5126356470301592,
+     "melody": 0.4706379681956188,
+     "last_vowel": 0.4387523719165085,
+     "edge2": 0.4720123914400511,
+     "edge3": 0.47615366271191895,
+     "edge4": 0.4937209096124451
+    },
+    "_max": {
+     "baseline": 0.35924112607099146,
+     "consonant_count": 0.4906950869344585,
+     "abstract_cv": 0.5165421028981091,
+     "vocalised": 0.5394042232277526,
+     "melody": 0.5520956235691236,
+     "last_vowel": 0.553194738078459,
+     "edge2": 0.5286086476275853,
+     "edge3": 0.5201170468836422,
+     "edge4": 0.5120455618940695
+    }
+   },
+   "summary": {
+    "baseline": {
+     "raw_mean": 0.3592,
+     "raw_sd": 0.0,
+     "raw_min": 0.3592,
+     "raw_max": 0.3592,
+     "chance": 0.3592,
+     "chance_q95": 0.3592,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4744,
+     "raw_sd": 0.0012,
+     "raw_min": 0.4708,
+     "raw_max": 0.4759,
+     "chance": 0.3819,
+     "chance_q95": 0.446,
+     "corrected_mean": 0.0925
+    },
+    "abstract_cv": {
+     "raw_mean": 0.662,
+     "raw_sd": 0.0048,
+     "raw_min": 0.6428,
+     "raw_max": 0.6736,
+     "chance": 0.4495,
+     "chance_q95": 0.4958,
+     "corrected_mean": 0.2125
+    },
+    "vocalised": {
+     "raw_mean": 0.7972,
+     "raw_sd": 0.0039,
+     "raw_min": 0.7879,
+     "raw_max": 0.8051,
+     "chance": 0.4688,
+     "chance_q95": 0.5126,
+     "corrected_mean": 0.3283
+    },
+    "melody": {
+     "raw_mean": 0.756,
+     "raw_sd": 0.0023,
+     "raw_min": 0.741,
+     "raw_max": 0.7565,
+     "chance": 0.4142,
+     "chance_q95": 0.4706,
+     "corrected_mean": 0.3418
+    },
+    "last_vowel": {
+     "raw_mean": 0.6987,
+     "raw_sd": 0.0,
+     "raw_min": 0.6987,
+     "raw_max": 0.6987,
+     "chance": 0.371,
+     "chance_q95": 0.4388,
+     "corrected_mean": 0.3277
+    },
+    "wins": {
+     "melody": 98,
+     "last_vowel": 2
+    },
+    "stable_winner": "melody",
+    "levels_above_chance": [
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "all_levels": {
+    "baseline": {
+     "raw_mean": 0.3592,
+     "raw_sd": 0.0,
+     "raw_min": 0.3592,
+     "raw_max": 0.3592,
+     "chance": 0.3592,
+     "chance_q95": 0.3592,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4744,
+     "raw_sd": 0.0012,
+     "raw_min": 0.4708,
+     "raw_max": 0.4759,
+     "chance": 0.3819,
+     "chance_q95": 0.446,
+     "corrected_mean": 0.0925
+    },
+    "abstract_cv": {
+     "raw_mean": 0.662,
+     "raw_sd": 0.0048,
+     "raw_min": 0.6428,
+     "raw_max": 0.6736,
+     "chance": 0.4495,
+     "chance_q95": 0.4958,
+     "corrected_mean": 0.2125
+    },
+    "vocalised": {
+     "raw_mean": 0.7972,
+     "raw_sd": 0.0039,
+     "raw_min": 0.7879,
+     "raw_max": 0.8051,
+     "chance": 0.4688,
+     "chance_q95": 0.5126,
+     "corrected_mean": 0.3283
+    },
+    "melody": {
+     "raw_mean": 0.756,
+     "raw_sd": 0.0023,
+     "raw_min": 0.741,
+     "raw_max": 0.7565,
+     "chance": 0.4142,
+     "chance_q95": 0.4706,
+     "corrected_mean": 0.3418
+    },
+    "last_vowel": {
+     "raw_mean": 0.6987,
+     "raw_sd": 0.0,
+     "raw_min": 0.6987,
+     "raw_max": 0.6987,
+     "chance": 0.371,
+     "chance_q95": 0.4388,
+     "corrected_mean": 0.3277
+    },
+    "edge2": {
+     "raw_mean": 0.774,
+     "raw_sd": 0.0023,
+     "raw_min": 0.7673,
+     "raw_max": 0.7756,
+     "chance": 0.3931,
+     "chance_q95": 0.472,
+     "corrected_mean": 0.3808
+    },
+    "edge3": {
+     "raw_mean": 0.7851,
+     "raw_sd": 0.0022,
+     "raw_min": 0.7791,
+     "raw_max": 0.7899,
+     "chance": 0.4159,
+     "chance_q95": 0.4762,
+     "corrected_mean": 0.3692
+    },
+    "edge4": {
+     "raw_mean": 0.7993,
+     "raw_sd": 0.0036,
+     "raw_min": 0.7885,
+     "raw_max": 0.8076,
+     "chance": 0.4479,
+     "chance_q95": 0.4937,
+     "corrected_mean": 0.3514
+    },
+    "wins": {
+     "edge2": 100
+    },
+    "stable_winner": "edge2",
+    "levels_above_chance": [
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel",
+     "edge2",
+     "edge3",
+     "edge4"
+    ]
+   },
+   "vocalised_minus": {
+    "consonant_count": {
+     "mean": 0.2359,
+     "min": 0.2264,
+     "max": 0.2435,
+     "share_positive": 1.0
+    },
+    "abstract_cv": {
+     "mean": 0.1158,
+     "min": 0.0988,
+     "max": 0.1344,
+     "share_positive": 1.0
+    },
+    "melody": {
+     "mean": -0.0134,
+     "min": -0.0226,
+     "max": -0.0004,
+     "share_positive": 0.0
+    },
+    "last_vowel": {
+     "mean": 0.0006,
+     "min": -0.0087,
+     "max": 0.0086,
+     "share_positive": 0.54
+    },
+    "edge2": {
+     "mean": -0.0525,
+     "min": -0.0634,
+     "max": -0.039,
+     "share_positive": 0.0
+    },
+    "edge3": {
+     "mean": -0.0408,
+     "min": -0.0502,
+     "max": -0.0317,
+     "share_positive": 0.0
+    },
+    "edge4": {
+     "mean": -0.0231,
+     "min": -0.031,
+     "max": -0.015,
+     "share_positive": 0.0
+    }
+   },
+   "last_vowel_share_of_vocalised_gain": 0.998,
+   "A4": {
+    "consonant_count": {
+     "U": 0.0042,
+     "kappa": 0.0667
+    },
+    "abstract_cv": {
+     "U": 0.1117,
+     "kappa": 0.3341
+    },
+    "vocalised": {
+     "U": 0.3576,
+     "kappa": 0.5946
+    },
+    "melody": {
+     "U": 0.237,
+     "kappa": 0.5138
+    },
+    "last_vowel": {
+     "U": 0.1814,
+     "kappa": 0.4097
+    },
+    "edge2": {
+     "U": 0.3,
+     "kappa": 0.5497
+    },
+    "edge3": {
+     "U": 0.3226,
+     "kappa": 0.5712
+    },
+    "edge4": {
+     "U": 0.3359,
+     "kappa": 0.5987
+    }
+   }
+  },
+  "robust | 3-way": {
+   "chance": {
+    "baseline": 0.2459312839059674,
+    "consonant_count": 0.2479843067748918,
+    "abstract_cv": 0.26665871174298894,
+    "vocalised": 0.28597955013925386,
+    "melody": 0.25059496935092246,
+    "last_vowel": 0.2460907389030669,
+    "edge2": 0.24708371242302704,
+    "edge3": 0.25322774200184756,
+    "edge4": 0.2691762076088403,
+    "_q95": {
+     "baseline": 0.24593128390596744,
+     "consonant_count": 0.26150556767880795,
+     "abstract_cv": 0.290767198849065,
+     "vocalised": 0.3125917745682816,
+     "melody": 0.26997638658653555,
+     "last_vowel": 0.24593128390596744,
+     "edge2": 0.24599435700205474,
+     "edge3": 0.2745230705955124,
+     "edge4": 0.2906985088342225
+    },
+    "_max": {
+     "baseline": 0.24593128390596744,
+     "consonant_count": 0.265755450598731,
+     "abstract_cv": 0.31877811449273913,
+     "vocalised": 0.3362859648576997,
+     "melody": 0.29051782116693325,
+     "last_vowel": 0.26187678361591404,
+     "edge2": 0.3055721394776911,
+     "edge3": 0.2978741240576425,
+     "edge4": 0.3042078215208409
+    }
+   },
+   "summary": {
+    "baseline": {
+     "raw_mean": 0.2459,
+     "raw_sd": 0.0,
+     "raw_min": 0.2459,
+     "raw_max": 0.2459,
+     "chance": 0.2459,
+     "chance_q95": 0.2459,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.2458,
+     "raw_sd": 0.0004,
+     "raw_min": 0.2449,
+     "raw_max": 0.2479,
+     "chance": 0.248,
+     "chance_q95": 0.2615,
+     "corrected_mean": -0.0021
+    },
+    "abstract_cv": {
+     "raw_mean": 0.504,
+     "raw_sd": 0.0084,
+     "raw_min": 0.4813,
+     "raw_max": 0.5191,
+     "chance": 0.2667,
+     "chance_q95": 0.2908,
+     "corrected_mean": 0.2373
+    },
+    "vocalised": {
+     "raw_mean": 0.6264,
+     "raw_sd": 0.0093,
+     "raw_min": 0.5969,
+     "raw_max": 0.6484,
+     "chance": 0.286,
+     "chance_q95": 0.3126,
+     "corrected_mean": 0.3404
+    },
+    "melody": {
+     "raw_mean": 0.5418,
+     "raw_sd": 0.0026,
+     "raw_min": 0.5361,
+     "raw_max": 0.5478,
+     "chance": 0.2506,
+     "chance_q95": 0.27,
+     "corrected_mean": 0.2912
+    },
+    "last_vowel": {
+     "raw_mean": 0.449,
+     "raw_sd": 0.0024,
+     "raw_min": 0.4428,
+     "raw_max": 0.4542,
+     "chance": 0.2461,
+     "chance_q95": 0.2459,
+     "corrected_mean": 0.2029
+    },
+    "wins": {
+     "vocalised": 100
+    },
+    "stable_winner": "vocalised",
+    "levels_above_chance": [
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "all_levels": {
+    "baseline": {
+     "raw_mean": 0.2459,
+     "raw_sd": 0.0,
+     "raw_min": 0.2459,
+     "raw_max": 0.2459,
+     "chance": 0.2459,
+     "chance_q95": 0.2459,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.2458,
+     "raw_sd": 0.0004,
+     "raw_min": 0.2449,
+     "raw_max": 0.2479,
+     "chance": 0.248,
+     "chance_q95": 0.2615,
+     "corrected_mean": -0.0021
+    },
+    "abstract_cv": {
+     "raw_mean": 0.504,
+     "raw_sd": 0.0084,
+     "raw_min": 0.4813,
+     "raw_max": 0.5191,
+     "chance": 0.2667,
+     "chance_q95": 0.2908,
+     "corrected_mean": 0.2373
+    },
+    "vocalised": {
+     "raw_mean": 0.6264,
+     "raw_sd": 0.0093,
+     "raw_min": 0.5969,
+     "raw_max": 0.6484,
+     "chance": 0.286,
+     "chance_q95": 0.3126,
+     "corrected_mean": 0.3404
+    },
+    "melody": {
+     "raw_mean": 0.5418,
+     "raw_sd": 0.0026,
+     "raw_min": 0.5361,
+     "raw_max": 0.5478,
+     "chance": 0.2506,
+     "chance_q95": 0.27,
+     "corrected_mean": 0.2912
+    },
+    "last_vowel": {
+     "raw_mean": 0.449,
+     "raw_sd": 0.0024,
+     "raw_min": 0.4428,
+     "raw_max": 0.4542,
+     "chance": 0.2461,
+     "chance_q95": 0.2459,
+     "corrected_mean": 0.2029
+    },
+    "edge2": {
+     "raw_mean": 0.4834,
+     "raw_sd": 0.0004,
+     "raw_min": 0.4812,
+     "raw_max": 0.4855,
+     "chance": 0.2471,
+     "chance_q95": 0.246,
+     "corrected_mean": 0.2363
+    },
+    "edge3": {
+     "raw_mean": 0.5719,
+     "raw_sd": 0.0052,
+     "raw_min": 0.5551,
+     "raw_max": 0.5821,
+     "chance": 0.2532,
+     "chance_q95": 0.2745,
+     "corrected_mean": 0.3187
+    },
+    "edge4": {
+     "raw_mean": 0.6376,
+     "raw_sd": 0.0068,
+     "raw_min": 0.6084,
+     "raw_max": 0.6523,
+     "chance": 0.2692,
+     "chance_q95": 0.2907,
+     "corrected_mean": 0.3684
+    },
+    "wins": {
+     "edge4": 100
+    },
+    "stable_winner": "edge4",
+    "levels_above_chance": [
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel",
+     "edge2",
+     "edge3",
+     "edge4"
+    ]
+   },
+   "vocalised_minus": {
+    "consonant_count": {
+     "mean": 0.3425,
+     "min": 0.313,
+     "max": 0.3645,
+     "share_positive": 1.0
+    },
+    "abstract_cv": {
+     "mean": 0.1031,
+     "min": 0.0776,
+     "max": 0.1273,
+     "share_positive": 1.0
+    },
+    "melody": {
+     "mean": 0.0491,
+     "min": 0.0198,
+     "max": 0.0759,
+     "share_positive": 1.0
+    },
+    "last_vowel": {
+     "mean": 0.1375,
+     "min": 0.1066,
+     "max": 0.1626,
+     "share_positive": 1.0
+    },
+    "edge2": {
+     "mean": 0.1041,
+     "min": 0.0746,
+     "max": 0.1261,
+     "share_positive": 1.0
+    },
+    "edge3": {
+     "mean": 0.0217,
+     "min": -0.0043,
+     "max": 0.0435,
+     "share_positive": 0.99
+    },
+    "edge4": {
+     "mean": -0.028,
+     "min": -0.0486,
+     "max": -0.0065,
+     "share_positive": 0.0
+    }
+   },
+   "last_vowel_share_of_vocalised_gain": 0.596
+  },
+  "robust | External": {
+   "chance": {
+    "baseline": 0.36889692585895106,
+    "consonant_count": 0.38240032417821135,
+    "abstract_cv": 0.4422875994484212,
+    "vocalised": 0.4634716845965861,
+    "melody": 0.4019612550460451,
+    "last_vowel": 0.37364475839559086,
+    "edge2": 0.38309459531763707,
+    "edge3": 0.40340482929165383,
+    "edge4": 0.4405968163780619,
+    "_q95": {
+     "baseline": 0.3688969258589512,
+     "consonant_count": 0.44770616760021625,
+     "abstract_cv": 0.4871647984114545,
+     "vocalised": 0.5092047965668064,
+     "melody": 0.4556669060793545,
+     "last_vowel": 0.4097787177364571,
+     "edge2": 0.4424090727605937,
+     "edge3": 0.46087761293924456,
+     "edge4": 0.4867162250843456
+    },
+    "_max": {
+     "baseline": 0.3688969258589512,
+     "consonant_count": 0.4818557711875382,
+     "abstract_cv": 0.49630731244398363,
+     "vocalised": 0.5401408935891694,
+     "melody": 0.49264526563719035,
+     "last_vowel": 0.47568543987981327,
+     "edge2": 0.4892267664037727,
+     "edge3": 0.5231791902570857,
+     "edge4": 0.5223581066609552
+    }
+   },
+   "summary": {
+    "baseline": {
+     "raw_mean": 0.3689,
+     "raw_sd": 0.0,
+     "raw_min": 0.3689,
+     "raw_max": 0.3689,
+     "chance": 0.3689,
+     "chance_q95": 0.3689,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4704,
+     "raw_sd": 0.0086,
+     "raw_min": 0.4518,
+     "raw_max": 0.4772,
+     "chance": 0.3824,
+     "chance_q95": 0.4477,
+     "corrected_mean": 0.088
+    },
+    "abstract_cv": {
+     "raw_mean": 0.6563,
+     "raw_sd": 0.0043,
+     "raw_min": 0.6455,
+     "raw_max": 0.6665,
+     "chance": 0.4423,
+     "chance_q95": 0.4872,
+     "corrected_mean": 0.214
+    },
+    "vocalised": {
+     "raw_mean": 0.79,
+     "raw_sd": 0.0042,
+     "raw_min": 0.7795,
+     "raw_max": 0.8021,
+     "chance": 0.4635,
+     "chance_q95": 0.5092,
+     "corrected_mean": 0.3265
+    },
+    "melody": {
+     "raw_mean": 0.7217,
+     "raw_sd": 0.0044,
+     "raw_min": 0.7059,
+     "raw_max": 0.7313,
+     "chance": 0.402,
+     "chance_q95": 0.4557,
+     "corrected_mean": 0.3197
+    },
+    "last_vowel": {
+     "raw_mean": 0.6545,
+     "raw_sd": 0.0046,
+     "raw_min": 0.6443,
+     "raw_max": 0.6669,
+     "chance": 0.3736,
+     "chance_q95": 0.4098,
+     "corrected_mean": 0.2809
+    },
+    "wins": {
+     "vocalised": 87,
+     "melody": 13
+    },
+    "stable_winner": null,
+    "levels_above_chance": [
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "all_levels": {
+    "baseline": {
+     "raw_mean": 0.3689,
+     "raw_sd": 0.0,
+     "raw_min": 0.3689,
+     "raw_max": 0.3689,
+     "chance": 0.3689,
+     "chance_q95": 0.3689,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4704,
+     "raw_sd": 0.0086,
+     "raw_min": 0.4518,
+     "raw_max": 0.4772,
+     "chance": 0.3824,
+     "chance_q95": 0.4477,
+     "corrected_mean": 0.088
+    },
+    "abstract_cv": {
+     "raw_mean": 0.6563,
+     "raw_sd": 0.0043,
+     "raw_min": 0.6455,
+     "raw_max": 0.6665,
+     "chance": 0.4423,
+     "chance_q95": 0.4872,
+     "corrected_mean": 0.214
+    },
+    "vocalised": {
+     "raw_mean": 0.79,
+     "raw_sd": 0.0042,
+     "raw_min": 0.7795,
+     "raw_max": 0.8021,
+     "chance": 0.4635,
+     "chance_q95": 0.5092,
+     "corrected_mean": 0.3265
+    },
+    "melody": {
+     "raw_mean": 0.7217,
+     "raw_sd": 0.0044,
+     "raw_min": 0.7059,
+     "raw_max": 0.7313,
+     "chance": 0.402,
+     "chance_q95": 0.4557,
+     "corrected_mean": 0.3197
+    },
+    "last_vowel": {
+     "raw_mean": 0.6545,
+     "raw_sd": 0.0046,
+     "raw_min": 0.6443,
+     "raw_max": 0.6669,
+     "chance": 0.3736,
+     "chance_q95": 0.4098,
+     "corrected_mean": 0.2809
+    },
+    "edge2": {
+     "raw_mean": 0.7482,
+     "raw_sd": 0.0027,
+     "raw_min": 0.7399,
+     "raw_max": 0.7508,
+     "chance": 0.3831,
+     "chance_q95": 0.4424,
+     "corrected_mean": 0.3651
+    },
+    "edge3": {
+     "raw_mean": 0.769,
+     "raw_sd": 0.0023,
+     "raw_min": 0.7643,
+     "raw_max": 0.7746,
+     "chance": 0.4034,
+     "chance_q95": 0.4609,
+     "corrected_mean": 0.3655
+    },
+    "edge4": {
+     "raw_mean": 0.7886,
+     "raw_sd": 0.0036,
+     "raw_min": 0.7787,
+     "raw_max": 0.7965,
+     "chance": 0.4406,
+     "chance_q95": 0.4867,
+     "corrected_mean": 0.348
+    },
+    "wins": {
+     "edge3": 58,
+     "edge2": 42
+    },
+    "stable_winner": null,
+    "levels_above_chance": [
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel",
+     "edge2",
+     "edge3",
+     "edge4"
+    ]
+   },
+   "vocalised_minus": {
+    "consonant_count": {
+     "mean": 0.2385,
+     "min": 0.2247,
+     "max": 0.2627,
+     "share_positive": 1.0
+    },
+    "abstract_cv": {
+     "mean": 0.1125,
+     "min": 0.099,
+     "max": 0.1282,
+     "share_positive": 1.0
+    },
+    "melody": {
+     "mean": 0.0068,
+     "min": -0.0132,
+     "max": 0.0253,
+     "share_positive": 0.87
+    },
+    "last_vowel": {
+     "mean": 0.0456,
+     "min": 0.0228,
+     "max": 0.0644,
+     "share_positive": 1.0
+    },
+    "edge2": {
+     "mean": -0.0386,
+     "min": -0.0516,
+     "max": -0.0264,
+     "share_positive": 0.0
+    },
+    "edge3": {
+     "mean": -0.039,
+     "min": -0.0519,
+     "max": -0.0263,
+     "share_positive": 0.0
+    },
+    "edge4": {
+     "mean": -0.0214,
+     "min": -0.0307,
+     "max": -0.012,
+     "share_positive": 0.0
+    }
+   },
+   "last_vowel_share_of_vocalised_gain": 0.86
+  },
+  "old | 3-way": {
+   "chance": {
+    "baseline": 0.23393263070882417,
+    "consonant_count": 0.2362151151836971,
+    "abstract_cv": 0.26151889762449976,
+    "vocalised": 0.2870527500456395,
+    "melody": 0.24140691307377476,
+    "last_vowel": 0.23437450704880256,
+    "_q95": {
+     "baseline": 0.2339326307088241,
+     "consonant_count": 0.2503339811263933,
+     "abstract_cv": 0.2854786917580314,
+     "vocalised": 0.3157363059068,
+     "melody": 0.2680723090447729,
+     "last_vowel": 0.2339326307088241
+    },
+    "_max": {
+     "baseline": 0.2339326307088241,
+     "consonant_count": 0.25999796239306827,
+     "abstract_cv": 0.30970439215142337,
+     "vocalised": 0.3346003828246698,
+     "melody": 0.2809816440787796,
+     "last_vowel": 0.2781202647066618
+    }
+   },
+   "summary": {
+    "baseline": {
+     "raw_mean": 0.2339,
+     "raw_sd": 0.0,
+     "raw_min": 0.2339,
+     "raw_max": 0.2339,
+     "chance": 0.2339,
+     "chance_q95": 0.2339,
+     "corrected_mean": -0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.3799,
+     "raw_sd": 0.0003,
+     "raw_min": 0.3791,
+     "raw_max": 0.38,
+     "chance": 0.2362,
+     "chance_q95": 0.2503,
+     "corrected_mean": 0.1437
+    },
+    "abstract_cv": {
+     "raw_mean": 0.5467,
+     "raw_sd": 0.0072,
+     "raw_min": 0.5299,
+     "raw_max": 0.5673,
+     "chance": 0.2615,
+     "chance_q95": 0.2855,
+     "corrected_mean": 0.2852
+    },
+    "vocalised": {
+     "raw_mean": 0.6922,
+     "raw_sd": 0.0057,
+     "raw_min": 0.6765,
+     "raw_max": 0.7056,
+     "chance": 0.2871,
+     "chance_q95": 0.3157,
+     "corrected_mean": 0.4051
+    },
+    "melody": {
+     "raw_mean": 0.5603,
+     "raw_sd": 0.0054,
+     "raw_min": 0.5484,
+     "raw_max": 0.5702,
+     "chance": 0.2414,
+     "chance_q95": 0.2681,
+     "corrected_mean": 0.3189
+    },
+    "last_vowel": {
+     "raw_mean": 0.4702,
+     "raw_sd": 0.0,
+     "raw_min": 0.4702,
+     "raw_max": 0.4702,
+     "chance": 0.2344,
+     "chance_q95": 0.2339,
+     "corrected_mean": 0.2358
+    },
+    "wins": {
+     "vocalised": 100
+    },
+    "stable_winner": "vocalised",
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "all_levels": {
+    "baseline": {
+     "raw_mean": 0.2339,
+     "raw_sd": 0.0,
+     "raw_min": 0.2339,
+     "raw_max": 0.2339,
+     "chance": 0.2339,
+     "chance_q95": 0.2339,
+     "corrected_mean": -0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.3799,
+     "raw_sd": 0.0003,
+     "raw_min": 0.3791,
+     "raw_max": 0.38,
+     "chance": 0.2362,
+     "chance_q95": 0.2503,
+     "corrected_mean": 0.1437
+    },
+    "abstract_cv": {
+     "raw_mean": 0.5467,
+     "raw_sd": 0.0072,
+     "raw_min": 0.5299,
+     "raw_max": 0.5673,
+     "chance": 0.2615,
+     "chance_q95": 0.2855,
+     "corrected_mean": 0.2852
+    },
+    "vocalised": {
+     "raw_mean": 0.6922,
+     "raw_sd": 0.0057,
+     "raw_min": 0.6765,
+     "raw_max": 0.7056,
+     "chance": 0.2871,
+     "chance_q95": 0.3157,
+     "corrected_mean": 0.4051
+    },
+    "melody": {
+     "raw_mean": 0.5603,
+     "raw_sd": 0.0054,
+     "raw_min": 0.5484,
+     "raw_max": 0.5702,
+     "chance": 0.2414,
+     "chance_q95": 0.2681,
+     "corrected_mean": 0.3189
+    },
+    "last_vowel": {
+     "raw_mean": 0.4702,
+     "raw_sd": 0.0,
+     "raw_min": 0.4702,
+     "raw_max": 0.4702,
+     "chance": 0.2344,
+     "chance_q95": 0.2339,
+     "corrected_mean": 0.2358
+    },
+    "wins": {
+     "vocalised": 100
+    },
+    "stable_winner": "vocalised",
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "vocalised_minus": {
+    "consonant_count": {
+     "mean": 0.2615,
+     "min": 0.2457,
+     "max": 0.2757,
+     "share_positive": 1.0
+    },
+    "abstract_cv": {
+     "mean": 0.12,
+     "min": 0.0917,
+     "max": 0.139,
+     "share_positive": 1.0
+    },
+    "melody": {
+     "mean": 0.0863,
+     "min": 0.0617,
+     "max": 0.1026,
+     "share_positive": 1.0
+    },
+    "last_vowel": {
+     "mean": 0.1694,
+     "min": 0.1537,
+     "max": 0.1828,
+     "share_positive": 1.0
+    }
+   },
+   "last_vowel_share_of_vocalised_gain": 0.582
+  },
+  "old | External": {
+   "chance": {
+    "baseline": 0.35089894606323635,
+    "consonant_count": 0.38647475799506004,
+    "abstract_cv": 0.4674622245747714,
+    "vocalised": 0.47896550847758496,
+    "melody": 0.44888573245974234,
+    "last_vowel": 0.3820236935436624,
+    "_q95": {
+     "baseline": 0.3508989460632362,
+     "consonant_count": 0.45501079412392315,
+     "abstract_cv": 0.5229816831443098,
+     "vocalised": 0.5174820915558066,
+     "melody": 0.5066952146684223,
+     "last_vowel": 0.4963648400865238
+    },
+    "_max": {
+     "baseline": 0.3508989460632362,
+     "consonant_count": 0.49053099324145244,
+     "abstract_cv": 0.5432818881588598,
+     "vocalised": 0.5434874182463142,
+     "melody": 0.5513565527247577,
+     "last_vowel": 0.5567228834588047
+    }
+   },
+   "summary": {
+    "baseline": {
+     "raw_mean": 0.3509,
+     "raw_sd": 0.0,
+     "raw_min": 0.3509,
+     "raw_max": 0.3509,
+     "chance": 0.3509,
+     "chance_q95": 0.3509,
+     "corrected_mean": -0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4933,
+     "raw_sd": 0.0017,
+     "raw_min": 0.4876,
+     "raw_max": 0.4943,
+     "chance": 0.3865,
+     "chance_q95": 0.455,
+     "corrected_mean": 0.1068
+    },
+    "abstract_cv": {
+     "raw_mean": 0.6844,
+     "raw_sd": 0.0054,
+     "raw_min": 0.6685,
+     "raw_max": 0.6974,
+     "chance": 0.4675,
+     "chance_q95": 0.523,
+     "corrected_mean": 0.2169
+    },
+    "vocalised": {
+     "raw_mean": 0.8008,
+     "raw_sd": 0.0041,
+     "raw_min": 0.7901,
+     "raw_max": 0.8113,
+     "chance": 0.479,
+     "chance_q95": 0.5175,
+     "corrected_mean": 0.3218
+    },
+    "melody": {
+     "raw_mean": 0.7553,
+     "raw_sd": 0.0018,
+     "raw_min": 0.7505,
+     "raw_max": 0.7582,
+     "chance": 0.4489,
+     "chance_q95": 0.5067,
+     "corrected_mean": 0.3064
+    },
+    "last_vowel": {
+     "raw_mean": 0.709,
+     "raw_sd": 0.0,
+     "raw_min": 0.709,
+     "raw_max": 0.709,
+     "chance": 0.382,
+     "chance_q95": 0.4964,
+     "corrected_mean": 0.327
+    },
+    "wins": {
+     "last_vowel": 90,
+     "vocalised": 10
+    },
+    "stable_winner": null,
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "all_levels": {
+    "baseline": {
+     "raw_mean": 0.3509,
+     "raw_sd": 0.0,
+     "raw_min": 0.3509,
+     "raw_max": 0.3509,
+     "chance": 0.3509,
+     "chance_q95": 0.3509,
+     "corrected_mean": -0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4933,
+     "raw_sd": 0.0017,
+     "raw_min": 0.4876,
+     "raw_max": 0.4943,
+     "chance": 0.3865,
+     "chance_q95": 0.455,
+     "corrected_mean": 0.1068
+    },
+    "abstract_cv": {
+     "raw_mean": 0.6844,
+     "raw_sd": 0.0054,
+     "raw_min": 0.6685,
+     "raw_max": 0.6974,
+     "chance": 0.4675,
+     "chance_q95": 0.523,
+     "corrected_mean": 0.2169
+    },
+    "vocalised": {
+     "raw_mean": 0.8008,
+     "raw_sd": 0.0041,
+     "raw_min": 0.7901,
+     "raw_max": 0.8113,
+     "chance": 0.479,
+     "chance_q95": 0.5175,
+     "corrected_mean": 0.3218
+    },
+    "melody": {
+     "raw_mean": 0.7553,
+     "raw_sd": 0.0018,
+     "raw_min": 0.7505,
+     "raw_max": 0.7582,
+     "chance": 0.4489,
+     "chance_q95": 0.5067,
+     "corrected_mean": 0.3064
+    },
+    "last_vowel": {
+     "raw_mean": 0.709,
+     "raw_sd": 0.0,
+     "raw_min": 0.709,
+     "raw_max": 0.709,
+     "chance": 0.382,
+     "chance_q95": 0.4964,
+     "corrected_mean": 0.327
+    },
+    "wins": {
+     "last_vowel": 90,
+     "vocalised": 10
+    },
+    "stable_winner": null,
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "vocalised_minus": {
+    "consonant_count": {
+     "mean": 0.215,
+     "min": 0.2033,
+     "max": 0.2265,
+     "share_positive": 1.0
+    },
+    "abstract_cv": {
+     "mean": 0.1049,
+     "min": 0.0917,
+     "max": 0.1244,
+     "share_positive": 1.0
+    },
+    "melody": {
+     "mean": 0.0154,
+     "min": 0.0036,
+     "max": 0.0279,
+     "share_positive": 1.0
+    },
+    "last_vowel": {
+     "mean": -0.0052,
+     "min": -0.0159,
+     "max": 0.0053,
+     "share_positive": 0.1
+    }
+   },
+   "last_vowel_share_of_vocalised_gain": 1.016
+  }
+ },
+ "A2_oos_stroomer": {
+  "main | 3-way": {
+   "macro_f1": {
+    "consonant_count": 0.327,
+    "abstract_cv": 0.4564,
+    "vocalised": 0.5614,
+    "melody": 0.518,
+    "last_vowel": 0.4477,
+    "edge2": 0.4404,
+    "edge3": 0.4952,
+    "edge4": 0.5579
+   },
+   "chance": {
+    "consonant_count": 0.2842,
+    "abstract_cv": 0.3235,
+    "vocalised": 0.3326,
+    "melody": 0.3175,
+    "last_vowel": 0.3034,
+    "edge2": 0.3008,
+    "edge3": 0.3142,
+    "edge4": 0.3315
+   },
+   "corrected": {
+    "consonant_count": 0.0428,
+    "abstract_cv": 0.1329,
+    "vocalised": 0.2288,
+    "melody": 0.2005,
+    "last_vowel": 0.1443,
+    "edge2": 0.1396,
+    "edge3": 0.181,
+    "edge4": 0.2264
+   },
+   "differences": {
+    "edge2 - vocalised": {
+     "corrected_diff": -0.0891,
+     "ci95": [
+      -0.1092,
+      -0.0679
+     ]
+    },
+    "edge2 - last_vowel": {
+     "corrected_diff": -0.0046,
+     "ci95": [
+      -0.0103,
+      0.0015
+     ]
+    },
+    "edge3 - vocalised": {
+     "corrected_diff": -0.0478,
+     "ci95": [
+      -0.0711,
+      -0.0244
+     ]
+    },
+    "edge3 - last_vowel": {
+     "corrected_diff": 0.0367,
+     "ci95": [
+      0.0201,
+      0.053
+     ]
+    },
+    "edge4 - vocalised": {
+     "corrected_diff": -0.0023,
+     "ci95": [
+      -0.0181,
+      0.0132
+     ]
+    },
+    "edge4 - last_vowel": {
+     "corrected_diff": 0.0822,
+     "ci95": [
+      0.0621,
+      0.1034
+     ]
+    }
+   }
+  },
+  "main | External": {
+   "macro_f1": {
+    "consonant_count": 0.4745,
+    "abstract_cv": 0.632,
+    "vocalised": 0.7033,
+    "melody": 0.6863,
+    "last_vowel": 0.6773,
+    "edge2": 0.6946,
+    "edge3": 0.7062,
+    "edge4": 0.7018
+   },
+   "chance": {
+    "consonant_count": 0.4428,
+    "abstract_cv": 0.4935,
+    "vocalised": 0.5005,
+    "melody": 0.4936,
+    "last_vowel": 0.4983,
+    "edge2": 0.4946,
+    "edge3": 0.4928,
+    "edge4": 0.4995
+   },
+   "corrected": {
+    "consonant_count": 0.0317,
+    "abstract_cv": 0.1385,
+    "vocalised": 0.2028,
+    "melody": 0.1927,
+    "last_vowel": 0.179,
+    "edge2": 0.2,
+    "edge3": 0.2134,
+    "edge4": 0.2023
+   },
+   "differences": {
+    "edge2 - vocalised": {
+     "corrected_diff": -0.0027,
+     "ci95": [
+      -0.02,
+      0.0144
+     ]
+    },
+    "edge2 - last_vowel": {
+     "corrected_diff": 0.021,
+     "ci95": [
+      0.0046,
+      0.0376
+     ]
+    },
+    "edge3 - vocalised": {
+     "corrected_diff": 0.0107,
+     "ci95": [
+      -0.0038,
+      0.0256
+     ]
+    },
+    "edge3 - last_vowel": {
+     "corrected_diff": 0.0344,
+     "ci95": [
+      0.0173,
+      0.0533
+     ]
+    },
+    "edge4 - vocalised": {
+     "corrected_diff": -0.0005,
+     "ci95": [
+      -0.0137,
+      0.0131
+     ]
+    },
+    "edge4 - last_vowel": {
+     "corrected_diff": 0.0232,
+     "ci95": [
+      0.0053,
+      0.0419
+     ]
+    }
+   }
+  },
+  "robust | 3-way": {
+   "macro_f1": {
+    "consonant_count": 0.2567,
+    "abstract_cv": 0.4289,
+    "vocalised": 0.5524,
+    "melody": 0.5225,
+    "last_vowel": 0.446,
+    "edge2": 0.4372,
+    "edge3": 0.4997,
+    "edge4": 0.5499
+   },
+   "chance": {
+    "consonant_count": 0.2567,
+    "abstract_cv": 0.3192,
+    "vocalised": 0.3308,
+    "melody": 0.3199,
+    "last_vowel": 0.3075,
+    "edge2": 0.3038,
+    "edge3": 0.317,
+    "edge4": 0.3304
+   },
+   "corrected": {
+    "consonant_count": -0.0,
+    "abstract_cv": 0.1097,
+    "vocalised": 0.2216,
+    "melody": 0.2026,
+    "last_vowel": 0.1385,
+    "edge2": 0.1334,
+    "edge3": 0.1827,
+    "edge4": 0.2195
+   },
+   "differences": {
+    "edge2 - vocalised": {
+     "corrected_diff": -0.0881,
+     "ci95": [
+      -0.1095,
+      -0.0654
+     ]
+    },
+    "edge2 - last_vowel": {
+     "corrected_diff": -0.0051,
+     "ci95": [
+      -0.0158,
+      0.0055
+     ]
+    },
+    "edge3 - vocalised": {
+     "corrected_diff": -0.0389,
+     "ci95": [
+      -0.0623,
+      -0.0142
+     ]
+    },
+    "edge3 - last_vowel": {
+     "corrected_diff": 0.0442,
+     "ci95": [
+      0.0243,
+      0.0641
+     ]
+    },
+    "edge4 - vocalised": {
+     "corrected_diff": -0.002,
+     "ci95": [
+      -0.021,
+      0.0171
+     ]
+    },
+    "edge4 - last_vowel": {
+     "corrected_diff": 0.081,
+     "ci95": [
+      0.0586,
+      0.1036
+     ]
+    }
+   }
+  },
+  "robust | External": {
+   "macro_f1": {
+    "consonant_count": 0.471,
+    "abstract_cv": 0.6129,
+    "vocalised": 0.7012,
+    "melody": 0.6693,
+    "last_vowel": 0.6566,
+    "edge2": 0.6769,
+    "edge3": 0.6963,
+    "edge4": 0.7027
+   },
+   "chance": {
+    "consonant_count": 0.4481,
+    "abstract_cv": 0.4893,
+    "vocalised": 0.5002,
+    "melody": 0.4914,
+    "last_vowel": 0.4994,
+    "edge2": 0.4921,
+    "edge3": 0.4923,
+    "edge4": 0.5013
+   },
+   "corrected": {
+    "consonant_count": 0.0229,
+    "abstract_cv": 0.1236,
+    "vocalised": 0.201,
+    "melody": 0.1779,
+    "last_vowel": 0.1572,
+    "edge2": 0.1848,
+    "edge3": 0.204,
+    "edge4": 0.2014
+   },
+   "differences": {
+    "edge2 - vocalised": {
+     "corrected_diff": -0.0162,
+     "ci95": [
+      -0.0355,
+      0.0027
+     ]
+    },
+    "edge2 - last_vowel": {
+     "corrected_diff": 0.0276,
+     "ci95": [
+      0.0113,
+      0.0446
+     ]
+    },
+    "edge3 - vocalised": {
+     "corrected_diff": 0.0029,
+     "ci95": [
+      -0.0139,
+      0.0193
+     ]
+    },
+    "edge3 - last_vowel": {
+     "corrected_diff": 0.0468,
+     "ci95": [
+      0.0285,
+      0.0661
+     ]
+    },
+    "edge4 - vocalised": {
+     "corrected_diff": 0.0003,
+     "ci95": [
+      -0.0132,
+      0.0149
+     ]
+    },
+    "edge4 - last_vowel": {
+     "corrected_diff": 0.0442,
+     "ci95": [
+      0.0245,
+      0.0652
+     ]
+    }
+   }
+  }
+ },
+ "A3": {
+  "main": {
+   "database": {
+    "all": {
+     "a": "334/404",
+     "u": "53/230",
+     "OR": 15.93,
+     "p": 5.693996919809198e-51,
+     "tested": true,
+     "holds": true
+    },
+    "gender M": {
+     "a": "294/344",
+     "u": "48/212",
+     "OR": 20.09,
+     "p": 2.2259609555685385e-51,
+     "tested": true,
+     "holds": true
+    },
+    "gender F": {
+     "a": "40/60",
+     "u": "5/18",
+     "OR": 5.2,
+     "p": 0.003943216731365856,
+     "tested": true,
+     "holds": true
+    },
+    "MH over gender": {
+     "OR_MH": 16.68,
+     "z": 14.854,
+     "p": 0.0
+    },
+    "native": {
+     "a": "265/321",
+     "u": "41/195",
+     "OR": 17.77,
+     "p": 5.467557041461484e-45,
+     "tested": true,
+     "holds": true
+    },
+    "borrowed": {
+     "a": "69/83",
+     "u": "12/35",
+     "OR": 9.45,
+     "p": 4.167247950264635e-07,
+     "tested": true,
+     "holds": true
+    }
+   },
+   "adnor_new": {
+    "all": {
+     "a": "134/152",
+     "u": "44/72",
+     "OR": 4.74,
+     "p": 5.926744650935453e-06,
+     "tested": true,
+     "holds": true
+    },
+    "gender M": {
+     "a": "79/88",
+     "u": "23/45",
+     "OR": 8.4,
+     "p": 1.4046466727999339e-06,
+     "tested": true,
+     "holds": true
+    },
+    "gender F": {
+     "a": "55/64",
+     "u": "21/27",
+     "OR": 1.75,
+     "p": 0.2532496710649632,
+     "tested": true,
+     "holds": false
+    },
+    "MH over gender": {
+     "OR_MH": 4.59,
+     "z": 4.439,
+     "p": 4.51311142046773e-06
+    },
+    "native/borrowed": "no loan field"
+   },
+   "stroomer_new": {
+    "all": {
+     "a": "749/885",
+     "u": "215/644",
+     "OR": 10.99,
+     "p": 2.681048488289872e-96,
+     "tested": true,
+     "holds": true
+    },
+    "gender M": {
+     "a": "490/545",
+     "u": "141/469",
+     "OR": 20.72,
+     "p": 9.566254423718324e-92,
+     "tested": true,
+     "holds": true
+    },
+    "gender F": {
+     "a": "259/340",
+     "u": "74/175",
+     "OR": 4.36,
+     "p": 4.0180315902021367e-14,
+     "tested": true,
+     "holds": true
+    },
+    "MH over gender": {
+     "OR_MH": 10.85,
+     "z": 20.464,
+     "p": 0.0
+    },
+    "native": {
+     "a": "731/863",
+     "u": "212/633",
+     "OR": 11.0,
+     "p": 2.6815440916900925e-94,
+     "tested": true,
+     "holds": true
+    },
+    "borrowed": {
+     "a": "18/22",
+     "u": "3/11",
+     "OR": 12.0,
+     "p": 0.0036476178784057107,
+     "tested": true,
+     "holds": true
+    }
+   },
+   "H_agentive_action (database, one-sided CMH over last-vowel strata)": {
+    "strata": {
+     "a": [
+      [
+       110,
+       2
+      ],
+      [
+       224,
+       68
+      ]
+     ],
+     "i": [
+      [
+       36,
+       16
+      ],
+      [
+       143,
+       134
+      ]
+     ],
+     "none": [
+      [
+       6,
+       5
+      ],
+      [
+       15,
+       58
+      ]
+     ],
+     "u": [
+      [
+       26,
+       45
+      ],
+      [
+       27,
+       132
+      ]
+     ]
+    },
+    "OR_MH": 3.67,
+    "z": 6.521,
+    "p": 3.487943267543869e-11,
+    "confirmed": true
+   },
+   "logit LR (database)": {
+    "human": {
+     "LR": 17.75,
+     "df": 1,
+     "p": 2.517351689556039e-05
+    },
+    "animate": {
+     "LR": 20.33,
+     "df": 1,
+     "p": 6.509642670552983e-06
+    },
+    "derived": {
+     "LR": 61.57,
+     "df": 4,
+     "p": 1.3599007941159557e-12
+    },
+    "all three": {
+     "LR": 71.59,
+     "df": 6,
+     "p": 1.9314826211320804e-13
+    }
+   }
+  },
+  "robust": {
+   "database": {
+    "all": {
+     "a": "334/404",
+     "u": "57/230",
+     "OR": 14.48,
+     "p": 3.6340217138146177e-48,
+     "tested": true,
+     "holds": true
+    },
+    "gender M": {
+     "a": "294/344",
+     "u": "52/212",
+     "OR": 18.09,
+     "p": 1.659451891712214e-48,
+     "tested": true,
+     "holds": true
+    },
+    "gender F": {
+     "a": "40/60",
+     "u": "5/18",
+     "OR": 5.2,
+     "p": 0.003943216731365856,
+     "tested": true,
+     "holds": true
+    },
+    "MH over gender": {
+     "OR_MH": 15.32,
+     "z": 14.48,
+     "p": 0.0
+    },
+    "native": {
+     "a": "265/321",
+     "u": "45/195",
+     "OR": 15.77,
+     "p": 3.992915273420146e-42,
+     "tested": true,
+     "holds": true
+    },
+    "borrowed": {
+     "a": "69/83",
+     "u": "12/35",
+     "OR": 9.45,
+     "p": 4.167247950264635e-07,
+     "tested": true,
+     "holds": true
+    }
+   },
+   "adnor_new": {
+    "all": {
+     "a": "134/152",
+     "u": "44/72",
+     "OR": 4.74,
+     "p": 5.926744650935453e-06,
+     "tested": true,
+     "holds": true
+    },
+    "gender M": {
+     "a": "79/88",
+     "u": "23/45",
+     "OR": 8.4,
+     "p": 1.4046466727999339e-06,
+     "tested": true,
+     "holds": true
+    },
+    "gender F": {
+     "a": "55/64",
+     "u": "21/27",
+     "OR": 1.75,
+     "p": 0.2532496710649632,
+     "tested": true,
+     "holds": false
+    },
+    "MH over gender": {
+     "OR_MH": 4.59,
+     "z": 4.439,
+     "p": 4.51311142046773e-06
+    },
+    "native/borrowed": "no loan field"
+   },
+   "stroomer_new": {
+    "all": {
+     "a": "752/885",
+     "u": "227/644",
+     "OR": 10.39,
+     "p": 1.54418145157698e-91,
+     "tested": true,
+     "holds": true
+    },
+    "gender M": {
+     "a": "492/545",
+     "u": "153/469",
+     "OR": 19.17,
+     "p": 2.30129039333285e-86,
+     "tested": true,
+     "holds": true
+    },
+    "gender F": {
+     "a": "260/340",
+     "u": "74/175",
+     "OR": 4.44,
+     "p": 2.2867063389236173e-14,
+     "tested": true,
+     "holds": true
+    },
+    "MH over gender": {
+     "OR_MH": 10.48,
+     "z": 20.017,
+     "p": 0.0
+    },
+    "native": {
+     "a": "734/863",
+     "u": "224/633",
+     "OR": 10.39,
+     "p": 1.4198781158002478e-89,
+     "tested": true,
+     "holds": true
+    },
+    "borrowed": {
+     "a": "18/22",
+     "u": "3/11",
+     "OR": 12.0,
+     "p": 0.0036476178784057107,
+     "tested": true,
+     "holds": true
+    }
+   },
+   "H_agentive_action (database, one-sided CMH over last-vowel strata)": {
+    "strata": {
+     "a": [
+      [
+       110,
+       2
+      ],
+      [
+       224,
+       68
+      ]
+     ],
+     "i": [
+      [
+       36,
+       16
+      ],
+      [
+       144,
+       133
+      ]
+     ],
+     "none": [
+      [
+       6,
+       5
+      ],
+      [
+       35,
+       38
+      ]
+     ],
+     "u": [
+      [
+       27,
+       44
+      ],
+      [
+       30,
+       129
+      ]
+     ]
+    },
+    "OR_MH": 3.2,
+    "z": 5.905,
+    "p": 1.7582316713671275e-09,
+    "confirmed": true
+   },
+   "logit LR (database)": {
+    "human": {
+     "LR": 13.1,
+     "df": 1,
+     "p": 0.00029583509102945745
+    },
+    "animate": {
+     "LR": 14.81,
+     "df": 1,
+     "p": 0.00011877063055674743
+    },
+    "derived": {
+     "LR": 56.07,
+     "df": 4,
+     "p": 1.9431147854913717e-11
+    },
+    "all three": {
+     "LR": 64.25,
+     "df": 6,
+     "p": 6.134537629257088e-12
+    }
+   }
+  }
+ },
+ "A5": {
+  "3-way": {
+   "whole_word": {
+    "baseline": {
+     "raw_mean": 0.2395,
+     "raw_sd": 0.0,
+     "raw_min": 0.2395,
+     "raw_max": 0.2395,
+     "chance": 0.2395,
+     "chance_q95": 0.2395,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.3795,
+     "raw_sd": 0.0026,
+     "raw_min": 0.3732,
+     "raw_max": 0.3821,
+     "chance": 0.2417,
+     "chance_q95": 0.2513,
+     "corrected_mean": 0.1378
+    },
+    "abstract_cv": {
+     "raw_mean": 0.5667,
+     "raw_sd": 0.0056,
+     "raw_min": 0.5495,
+     "raw_max": 0.5767,
+     "chance": 0.2713,
+     "chance_q95": 0.2966,
+     "corrected_mean": 0.2954
+    },
+    "vocalised": {
+     "raw_mean": 0.7312,
+     "raw_sd": 0.0069,
+     "raw_min": 0.7081,
+     "raw_max": 0.7453,
+     "chance": 0.2869,
+     "chance_q95": 0.3154,
+     "corrected_mean": 0.4442
+    },
+    "melody": {
+     "raw_mean": 0.6006,
+     "raw_sd": 0.0031,
+     "raw_min": 0.5908,
+     "raw_max": 0.6084,
+     "chance": 0.2507,
+     "chance_q95": 0.277,
+     "corrected_mean": 0.3499
+    },
+    "last_vowel": {
+     "raw_mean": 0.4567,
+     "raw_sd": 0.0,
+     "raw_min": 0.4567,
+     "raw_max": 0.4567,
+     "chance": 0.24,
+     "chance_q95": 0.2407,
+     "corrected_mean": 0.2168
+    },
+    "wins": {
+     "vocalised": 100
+    },
+    "stable_winner": "vocalised",
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "grouped_folds": {
+    "baseline": {
+     "raw_mean": 0.2395,
+     "raw_sd": 0.0,
+     "raw_min": 0.2395,
+     "raw_max": 0.2395,
+     "chance": 0.2395,
+     "chance_q95": 0.2395,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.3449,
+     "raw_sd": 0.0128,
+     "raw_min": 0.3139,
+     "raw_max": 0.3652,
+     "chance": 0.2418,
+     "chance_q95": 0.2551,
+     "corrected_mean": 0.1031
+    },
+    "abstract_cv": {
+     "raw_mean": 0.5291,
+     "raw_sd": 0.0062,
+     "raw_min": 0.5111,
+     "raw_max": 0.5415,
+     "chance": 0.265,
+     "chance_q95": 0.2899,
+     "corrected_mean": 0.264
+    },
+    "vocalised": {
+     "raw_mean": 0.6669,
+     "raw_sd": 0.007,
+     "raw_min": 0.6457,
+     "raw_max": 0.6822,
+     "chance": 0.2869,
+     "chance_q95": 0.3146,
+     "corrected_mean": 0.38
+    },
+    "melody": {
+     "raw_mean": 0.5525,
+     "raw_sd": 0.0008,
+     "raw_min": 0.5509,
+     "raw_max": 0.5529,
+     "chance": 0.245,
+     "chance_q95": 0.2646,
+     "corrected_mean": 0.3075
+    },
+    "last_vowel": {
+     "raw_mean": 0.4696,
+     "raw_sd": 0.0,
+     "raw_min": 0.4696,
+     "raw_max": 0.4696,
+     "chance": 0.2397,
+     "chance_q95": 0.2395,
+     "corrected_mean": 0.2298
+    },
+    "wins": {
+     "vocalised": 100
+    },
+    "stable_winner": "vocalised",
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   }
+  },
+  "External": {
+   "whole_word": {
+    "baseline": {
+     "raw_mean": 0.3592,
+     "raw_sd": 0.0,
+     "raw_min": 0.3592,
+     "raw_max": 0.3592,
+     "chance": 0.3592,
+     "chance_q95": 0.3592,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4895,
+     "raw_sd": 0.0013,
+     "raw_min": 0.481,
+     "raw_max": 0.4897,
+     "chance": 0.3832,
+     "chance_q95": 0.4563,
+     "corrected_mean": 0.1063
+    },
+    "abstract_cv": {
+     "raw_mean": 0.6802,
+     "raw_sd": 0.0057,
+     "raw_min": 0.6683,
+     "raw_max": 0.6936,
+     "chance": 0.4524,
+     "chance_q95": 0.4939,
+     "corrected_mean": 0.2278
+    },
+    "vocalised": {
+     "raw_mean": 0.8154,
+     "raw_sd": 0.0039,
+     "raw_min": 0.8036,
+     "raw_max": 0.8235,
+     "chance": 0.4638,
+     "chance_q95": 0.5035,
+     "corrected_mean": 0.3516
+    },
+    "melody": {
+     "raw_mean": 0.7814,
+     "raw_sd": 0.0014,
+     "raw_min": 0.7776,
+     "raw_max": 0.785,
+     "chance": 0.4319,
+     "chance_q95": 0.4921,
+     "corrected_mean": 0.3495
+    },
+    "last_vowel": {
+     "raw_mean": 0.6509,
+     "raw_sd": 0.0,
+     "raw_min": 0.6509,
+     "raw_max": 0.6509,
+     "chance": 0.3663,
+     "chance_q95": 0.3854,
+     "corrected_mean": 0.2845
+    },
+    "wins": {
+     "vocalised": 73,
+     "melody": 27
+    },
+    "stable_winner": null,
+    "levels_above_chance": [
+     "consonant_count",
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   },
+   "grouped_folds": {
+    "baseline": {
+     "raw_mean": 0.3592,
+     "raw_sd": 0.0,
+     "raw_min": 0.3592,
+     "raw_max": 0.3592,
+     "chance": 0.3592,
+     "chance_q95": 0.3592,
+     "corrected_mean": 0.0
+    },
+    "consonant_count": {
+     "raw_mean": 0.4745,
+     "raw_sd": 0.0012,
+     "raw_min": 0.4701,
+     "raw_max": 0.4759,
+     "chance": 0.3827,
+     "chance_q95": 0.4565,
+     "corrected_mean": 0.0917
+    },
+    "abstract_cv": {
+     "raw_mean": 0.6627,
+     "raw_sd": 0.0054,
+     "raw_min": 0.644,
+     "raw_max": 0.6707,
+     "chance": 0.4515,
+     "chance_q95": 0.4991,
+     "corrected_mean": 0.2112
+    },
+    "vocalised": {
+     "raw_mean": 0.7981,
+     "raw_sd": 0.0044,
+     "raw_min": 0.7872,
+     "raw_max": 0.8072,
+     "chance": 0.4689,
+     "chance_q95": 0.5134,
+     "corrected_mean": 0.3292
+    },
+    "melody": {
+     "raw_mean": 0.7563,
+     "raw_sd": 0.0008,
+     "raw_min": 0.7528,
+     "raw_max": 0.7565,
+     "chance": 0.415,
+     "chance_q95": 0.4723,
+     "corrected_mean": 0.3414
+    },
+    "last_vowel": {
+     "raw_mean": 0.6987,
+     "raw_sd": 0.0,
+     "raw_min": 0.6987,
+     "raw_max": 0.6987,
+     "chance": 0.3717,
+     "chance_q95": 0.439,
+     "corrected_mean": 0.327
+    },
+    "wins": {
+     "melody": 100
+    },
+    "stable_winner": "melody",
+    "levels_above_chance": [
+     "abstract_cv",
+     "vocalised",
+     "melody",
+     "last_vowel"
+    ]
+   }
+  }
+ }
+}

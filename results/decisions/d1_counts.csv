@@ -1,0 +1,53 @@
+coding,sample,by,value,n,External,Internal,Mixed,a_suffix,bprime_changed_of_suffixed,rev_suffix_of_changed
+main,database,last_vowel,a,404,334,37,33,367,33/367,33/70
+main,database,last_vowel,i,329,179,63,87,266,87/266,87/150
+main,database,last_vowel,none,84,21,41,22,43,22/43,22/63
+main,database,last_vowel,u,230,53,150,27,80,27/80,27/177
+main,database,derivation,Abnakliy,4,4,0,0,4,0/4,0/0
+main,database,derivation,Action Nouns,80,65,8,7,72,7/72,7/15
+main,database,derivation,Adjective Of Origin,4,3,0,1,4,1/4,1/1
+main,database,derivation,Agentives,166,113,45,8,121,8/121,8/53
+main,database,derivation,Azddayru,2,0,2,0,0,0/0,0/2
+main,database,derivation,Instrumental Nouns,38,13,19,6,19,6/19,6/25
+main,database,derivation,Occupational Nouns,8,7,1,0,7,0/7,0/1
+main,database,derivation,Result of Verbal Action - WIP,3,3,0,0,3,0/3,0/0
+main,database,derivation,Stative Noun - WIP,1,1,0,0,1,0/1,0/0
+main,database,derivation,Tifrdi,1,0,1,0,0,0/0,0/1
+main,database,derivation,Tirrugza,2,2,0,0,2,0/2,0/0
+main,database,derivation,Ukris,6,6,0,0,6,0/6,0/0
+main,database,derivation,Underived,730,370,214,146,516,146/516,146/360
+main,database,derivation,Unknown,2,0,1,1,1,1/1,1/2
+main,adnor_new,last_vowel,a,152,134,1,17,151,17/151,17/18
+main,adnor_new,last_vowel,i,114,91,13,10,101,10/101,10/23
+main,adnor_new,last_vowel,none,10,3,4,3,6,3/6,3/7
+main,adnor_new,last_vowel,u,72,44,18,10,54,10/54,10/28
+main,stroomer_new,last_vowel,a,885,749,29,107,856,107/856,107/136
+main,stroomer_new,last_vowel,i,896,553,153,190,743,190/743,190/343
+main,stroomer_new,last_vowel,none,218,91,74,53,144,53/144,53/127
+main,stroomer_new,last_vowel,u,644,215,347,82,297,82/297,82/429
+robust,database,last_vowel,a,404,334,37,33,367,33/367,33/70
+robust,database,last_vowel,i,329,180,63,86,266,86/266,86/149
+robust,database,last_vowel,none,84,41,41,2,43,2/43,2/43
+robust,database,last_vowel,u,230,57,150,23,80,23/80,23/173
+robust,database,derivation,Abnakliy,4,4,0,0,4,0/4,0/0
+robust,database,derivation,Action Nouns,80,66,8,6,72,6/72,6/14
+robust,database,derivation,Adjective Of Origin,4,3,0,1,4,1/4,1/1
+robust,database,derivation,Agentives,166,113,45,8,121,8/121,8/53
+robust,database,derivation,Azddayru,2,0,2,0,0,0/0,0/2
+robust,database,derivation,Instrumental Nouns,38,14,19,5,19,5/19,5/24
+robust,database,derivation,Occupational Nouns,8,7,1,0,7,0/7,0/1
+robust,database,derivation,Result of Verbal Action - WIP,3,3,0,0,3,0/3,0/0
+robust,database,derivation,Stative Noun - WIP,1,1,0,0,1,0/1,0/0
+robust,database,derivation,Tifrdi,1,0,1,0,0,0/0,0/1
+robust,database,derivation,Tirrugza,2,2,0,0,2,0/2,0/0
+robust,database,derivation,Ukris,6,6,0,0,6,0/6,0/0
+robust,database,derivation,Underived,730,393,214,123,516,123/516,123/337
+robust,database,derivation,Unknown,2,0,1,1,1,1/1,1/2
+robust,adnor_new,last_vowel,a,152,134,1,17,151,17/151,17/18
+robust,adnor_new,last_vowel,i,114,91,13,10,101,10/101,10/23
+robust,adnor_new,last_vowel,none,10,5,4,1,6,1/6,1/5
+robust,adnor_new,last_vowel,u,72,44,18,10,54,10/54,10/28
+robust,stroomer_new,last_vowel,a,885,752,29,104,856,104/856,104/133
+robust,stroomer_new,last_vowel,i,896,553,153,190,743,190/743,190/343
+robust,stroomer_new,last_vowel,none,218,123,74,21,144,21/144,21/95
+robust,stroomer_new,last_vowel,u,644,227,347,70,297,70/297,70/417

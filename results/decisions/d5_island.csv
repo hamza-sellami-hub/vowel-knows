@@ -1,0 +1,30 @@
+sample,template,n,Internal,share_Internal
+database,ALL u themes,230,150,0.652
+database,CCCV,13,7,0.538
+database,CCCVC,73,55,0.753
+database,CCVC,23,15,0.652
+database,CCVCCV,12,7,0.583
+database,CVCVC,18,16,0.889
+adnor_new,ALL u themes,72,18,0.25
+adnor_new,CCVC,13,6,0.462
+stroomer_new,ALL u themes,644,347,0.539
+stroomer_new,CCCCVC,14,5,0.357
+stroomer_new,CCCV,45,36,0.8
+stroomer_new,CCCVC,167,104,0.623
+stroomer_new,CCCVCCV,21,21,1.0
+stroomer_new,CCV,16,11,0.688
+stroomer_new,CCVC,51,17,0.333
+stroomer_new,CCVCC,13,1,0.077
+stroomer_new,CCVCCC,18,5,0.278
+stroomer_new,CCVCCV,29,24,0.828
+stroomer_new,CCVCV,12,9,0.75
+stroomer_new,CVC,17,3,0.176
+stroomer_new,CVCC,14,3,0.214
+stroomer_new,CVCCC,10,4,0.4
+stroomer_new,CVCCV,28,23,0.821
+stroomer_new,CVCCVC,19,12,0.632
+stroomer_new,CVCV,18,13,0.722
+stroomer_new,CVCVC,24,17,0.708
+stroomer_new,VCC,10,3,0.3
+stroomer_new,VCCVC,22,0,0.0
+stroomer_new,VCVC,12,0,0.0

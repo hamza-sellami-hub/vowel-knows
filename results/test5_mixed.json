@@ -1,0 +1,741 @@
+{
+ "hypothesis": "Test 5: A+-n Mixed nouns are predicted Internal more often than -an Mixed nouns",
+ "n_A_n": 32,
+ "n_an": 68,
+ "results": {
+  "TM-voc": {
+   "table": [
+    [
+     4,
+     28
+    ],
+    [
+     17,
+     51
+    ]
+   ],
+   "rate_group": 0.125,
+   "rate_rest": 0.25,
+   "p_one_sided": 0.9595407252776714,
+   "significant": false,
+   "odds_ratio": 0.42857142857142855,
+   "or_95ci": [
+    0.1313318455928963,
+    1.3985447974066234
+   ]
+  },
+  "LR-MP": {
+   "table": [
+    [
+     4,
+     28
+    ],
+    [
+     11,
+     57
+    ]
+   ],
+   "rate_group": 0.125,
+   "rate_rest": 0.16176470588235295,
+   "p_one_sided": 0.7786957696320299,
+   "significant": false,
+   "odds_ratio": 0.7402597402597403,
+   "or_95ci": [
+    0.21626014214728648,
+    2.53391345075602
+   ]
+  }
+ },
+ "verdict": "not supported",
+ "secondary_predicted_External": {
+  "results": {
+   "TM-voc": {
+    "share_External_A_n": 0.375,
+    "share_External_an": 0.3382352941176471,
+    "p_two_sided": 0.822832420222122
+   },
+   "LR-MP": {
+    "share_External_A_n": 0.15625,
+    "share_External_an": 0.3088235294117647,
+    "p_two_sided": 0.14331189595686458
+   }
+  },
+  "decisive": false
+ },
+ "sensitivity_AblautFinalA_excluded": {
+  "n_A_n": 32,
+  "n_an": 56,
+  "results": {
+   "TM-voc": {
+    "table": [
+     [
+      4,
+      28
+     ],
+     [
+      11,
+      45
+     ]
+    ],
+    "rate_group": 0.125,
+    "rate_rest": 0.19642857142857142,
+    "p_one_sided": 0.8768090471170744,
+    "significant": false,
+    "odds_ratio": 0.5844155844155844,
+    "or_95ci": [
+     0.1694931147374473,
+     2.015076399043541
+    ]
+   },
+   "LR-MP": {
+    "table": [
+     [
+      4,
+      28
+     ],
+     [
+      10,
+      46
+     ]
+    ],
+    "rate_group": 0.125,
+    "rate_rest": 0.17857142857142858,
+    "p_one_sided": 0.8318098616702974,
+    "significant": false,
+    "odds_ratio": 0.6571428571428571,
+    "or_95ci": [
+     0.18807027518461364,
+     2.2961455991382884
+    ]
+   }
+  },
+  "verdict": "not supported",
+  "decisive": false
+ },
+ "robustness_LR_MP_without_r_aug": {
+  "result": {
+   "table": [
+    [
+     3,
+     29
+    ],
+    [
+     12,
+     56
+    ]
+   ],
+   "rate_group": 0.09375,
+   "rate_rest": 0.17647058823529413,
+   "p_one_sided": 0.9212672744490581,
+   "significant": false,
+   "odds_ratio": 0.4827586206896552,
+   "or_95ci": [
+    0.12612254086521701,
+    1.8478527648696634
+   ]
+  },
+  "decisive": false
+ },
+ "nouns": [
+  {
+   "recordID": 99,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 332,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 384,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 720,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 934,
+   "type": "A+-n",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1010,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1015,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1084,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1297,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1306,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 2157,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 2209,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 556,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 608,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 643,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1232,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1315,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1382,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1465,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1477,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1611,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1985,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 2016,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 2446,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 275,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 505,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1497,
+   "type": "A+-n",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1655,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 130,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 283,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 297,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 306,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 318,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 345,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 360,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 369,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 398,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 400,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 424,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 459,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 475,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 557,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 716,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 717,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 773,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 969,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 975,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1024,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1044,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1068,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1156,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1265,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1274,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1411,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1423,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1432,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1488,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1510,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1582,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1605,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1656,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1673,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1675,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1738,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1739,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1756,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1810,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1841,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1946,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 2170,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 159,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 392,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1657,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1863,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 231,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 406,
+   "type": "A+-n",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 430,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 472,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 680,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 795,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 988,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 992,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 998,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1035,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1100,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1147,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1177,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1207,
+   "type": "A+-n",
+   "tm_pred": "Mixed",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1233,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1418,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1505,
+   "type": "-an",
+   "tm_pred": "Mixed",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 1602,
+   "type": "A+-n",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1849,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 1949,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 2175,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 2180,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 2658,
+   "type": "A+-n",
+   "tm_pred": "External",
+   "lr_pred": "External"
+  },
+  {
+   "recordID": 307,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Internal"
+  },
+  {
+   "recordID": 1021,
+   "type": "-an",
+   "tm_pred": "External",
+   "lr_pred": "Mixed"
+  },
+  {
+   "recordID": 2147,
+   "type": "-an",
+   "tm_pred": "Internal",
+   "lr_pred": "Mixed"
+  }
+ ]
+}

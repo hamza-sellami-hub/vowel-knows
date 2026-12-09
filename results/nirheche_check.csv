@@ -1,0 +1,10 @@
+model,category,ours,published,diff
+Baseline,False,37.99,37.99,0.0
+Root,False,38.98,38.98,0.0
+Abstract,False,52.18,52.18,0.0
+Vocalized,False,62.43,62.43,0.0
+Baseline,True,53.79,53.79,0.0
+Root,True,53.84,53.84,0.0
+Abstract,True,65.52,65.52,-0.0
+Vocalized,True,69.13,69.13,0.0
+GCM s=0.3,True,66.25,66.25,-0.0

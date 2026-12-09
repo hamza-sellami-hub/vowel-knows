@@ -1,0 +1,122 @@
+recordID,gloss,singular,sg_theme,masc_plural,pl_theme,fem_plural,change,theme_final,rule_type,rule_reason,check_flag,author_type,author_note,final_type,final_source
+99,act of girding,ibiks,biks,ibaksn,baks,tibaksin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+332,"arm, bent",iʁil,iʁil,iʁaln,iʁal,tiʁalin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+384,belt,ibikks,bikks,ibakksn,bakks,tibakksin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+720,child,arbi,rbit,irbatn,rbat,tirbatin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,arba > arbatn,A+-n,rule
+934,exile,amzwug,mzwug,imzwagn,mzwag,timzwagin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+1010,river,asif,asif,isafn,isaf,,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,isaffn,A+-n,rule
+1015,straw,alim,alim,ilamn,ilam,,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,ilammn,A+-n,rule
+1084,knee,afud,fud,ifaddn,fadd,tifaddin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+1196,handicapped person who cannot walk,akuʃam,kuʃam,ikuʃamn,kuʃam,tikuʃamin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,-n,,excluded (plain -n),author
+1297,"fight, fight action",imiʁ,miʁ,imaʁn,maʁ,,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+1306,hand,afus,fus,ifassn,fass,tifassin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+2157,steam,irigg,rigg,iraggʷn,raggʷ,,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+2209,thief,imikr,mikr,imakrn,makr,timakrin,Ablaut,C,A+-n,consonant-final theme; Ablaut,,,,A+-n,rule
+556,fang,agl,agl,uglan,ugla,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,vowel change from a to u,-an,author
+608,tooth,aχʷs,aχʷs,uχsan,uχsa,tuχsin,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,a to u,-an,author
+643,finger,!adad,dad,!idudan,duda,!tidudin,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,a to u,-an,author
+1232,day,ass,ass,ussan,ussan,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,a to u,-an,author
+1315,male,awtm,awtm,iwtman,iwtma,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,,-an,author
+1382,thousand,!ifd,ifd,!afdan,afda,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,i to a,-an,author
+1465,belly button,!abud,abud,!ibudan,ibuda,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,,-an,author
+1477,night,!id,id,!adan,ada,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,i to a,-an,author
+1611,pestle,amur,amur,imuran,imura,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,,-an,author
+1985,soup,askkif,askkif,iskfan,iskfa,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,degemination + vowel deletion,-an,author
+2016,heel,awrz,wrz,iwrzan,wrza,,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,,-an,author
+2446,door,lbab,lbab,lbiban,lbiba,talbibanin,Ablaut + Final A,C,excluded,Ablaut + Final A: ambiguous (pre-registered exclusion),,-an,a to i,-an,author
+275,ram,izimmr,zimmr,izammarn,zammar,,Ablaut + Medial A,C,A+-n,consonant-final theme; Ablaut + Medial A,,,,A+-n,rule
+505,rope,izikr,zikr,izakarn,zakar,tizakarin,Ablaut + Medial A,C,A+-n,consonant-final theme; Ablaut + Medial A,,,,A+-n,rule
+1497,"nail, fingernail",iskr,iskr,askarn,askar,,Ablaut + Medial A,C,A+-n,consonant-final theme; Ablaut + Medial A,,,,A+-n,rule
+1655,hair,izbl,izbl,azbaln,azbal,,Ablaut + Medial A,C,A+-n,consonant-final theme; Ablaut + Medial A,,,,A+-n,rule
+130,"action of blowing (pejorative), anus (by metonymy)",!asud,sud,!isudan,suda,!tisudin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+283,jewel,abzg,bzg,ibzgan,bzga,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+297,beef,azgr,zgr,izgran,zgra,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+306,goat,ankkur,nkkur,inkʷran,nkʷra,tinkʷrin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+318,mud,!abluz,bluz,!iblzan,blza,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+345,burnous,aχnif,χnif,iχnfan,χnifa,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+360,cap,aqlmun,qlmun,iqʷlman,qʷlma,tiqʷlmin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+369,square of cultivated land,uzun,uzun,uzunan,uzuna,tuzunin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+398,camel,!arʕm,rʕm,!irʕman,rʕma,!tirʕmin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+400,field,igr,igr,igran,igra,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+424,horse,ajjis,ajjis,ijsan,ijsa,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+459,corner,aʁʷmmir,ʁʷmmir,iʁʷmran,ʁʷmra,tiʁʷmrin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+475,colostrum,adχʷs,dχʷs,idχʷsan,dχʷsa,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+557,wooden hook,akʷlib,kʷlib,ikʷlban,kʷlba,tikʷlbin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+716,"enclosure, fence, fencing",afrag,frag,ifrgan,frga,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+717,"paddock fence, hedge",ifrig,frig,ifrgan,frga,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+773,slave,ismg,smg,ismgan,smga,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+969,sickle,imgr,mgr,imgran,mgra,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+975,"crack, crack",asttiʁ,sttiʁ,istʁan,stʁa,tisttʁin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1024,whip,azfl,zfl,izflan,zfla,tizflin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1044,cold,!asmmid,smmid,!ismdan,smda,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1068,boy/girl,afruχ,fruχ,ifrχan,frχa,tifrχin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1156,long habit,aqʃʃab,qʃʃab,iqʃban,qʃba,tiqʃʃbin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1265,lip,anʃr,nʃr,inʃran,nʃra,tinʃrin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1274,hare,awtil,wtil,iwtlan,wtla,tiwtlin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1411,"piece, tearing action",agzzum,gzzum,igzʷman,gzʷma,tigzʷmin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1423,"quern, hand mill",azrg,zrg,izrgʷan,zrgʷa,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1432,wall,aʁʷrab,ʁʷrab,iʁʷrban,ʁʷrba,tiʁʷrbin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1488,ogre,!aʁʷzn,ʁʷzn,!iʁʷznan,ʁʷzna,!tiʁʷznin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1510,bone,iχs,χs,iχsan,χsa,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1582,partridge,askkur,skkur,iskʷran,skʷra,tiskʷrin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1605,stone fireplace,ink,nk,inkan,nka,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1656,fish,aslm,slm,islman,slma,tislmin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1673,inch,igʷmz,gʷmz,igʷmzan,gʷmza,tigʷmzin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1675,chicken coop,anʁʷr,nʁʷr,inʁʷran,nʁʷra,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1738,saddle,amsl,msl,imslan,msla,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1739,"root, nerve",!azur,zur,!izuran,zura,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1756,ravine,iʁzr,ʁzr,iʁzran,ʁzra,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1810,king,agllid,gllid,igldan,glda,tigldin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1841,pannier bag,awlk,wlk,iwlkan,wlka,tiwlkin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+1946,furrow,!adrf,drf,!idrfan,drfa,,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+2170,belly,aħlig,ħlig,iħlgan,ħlga,tiħlgin,Final A,C,-an,consonant-final theme; Final A,,,,-an,rule
+159,wing,ifr,fr,ifarran,farr,tifarrin,Medial A,C,A+-n,consonant-final theme; Medial A,,,,A+-n,rule
+392,jackal,uʃʃn,uʃʃn,uʃʃan,uʃʃan,tuʃʃanin,Medial A,C,A+-n,consonant-final theme; Medial A,,,,A+-n,rule
+1657,chest,admr,dmr,idmarn,dmar,tidmarin,Medial A,C,A+-n,consonant-final theme; Medial A,,,,A+-n,rule
+1863,Satan,iblis,blis,ibalisn,balis,,Medial A,C,A+-n,consonant-final theme; Medial A,,,,A+-n,rule
+231,slipper,aduku,duku,idukan,duka,tidukin,Ablaut,V,-an,vowel-final; feminine plural tidukin does not keep the a of duka,,,,-an,rule
+406,weevil,imtʃi,mtʃi,imtʃan,mtʃa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,A+-n,,A+-n,author
+430,dog,ajdi,ajdi,!ijdan,ijda,tajdijin,Ablaut,V,-an,vowel-final; feminine plural tajdijin does not keep the a of ijda,"feminine plural looks built on the singular theme, not the plural",,,-an,rule
+472,dove,,milla,,malliw,timalliwin,Ablaut,V,A+-n,vowel-final; feminine plural timalliwin keeps plural theme malliw,plural theme does not end in a,,,A+-n,rule
+680,"froth, foam",aluffi,luffi,iluffan,luffa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,A+-n,,A+-n,author
+795,star,itri,itri,itran,itra,titratin,Ablaut,V,A+-n,vowel-final; feminine plural titratin keeps plural theme itra,,,,A+-n,rule
+988,fiancé,isli,isli,islan,isla,tislatin,Ablaut,V,A+-n,vowel-final; feminine plural tislatin keeps plural theme isla,,,,A+-n,rule
+992,fig,!aqurri,qurri,!iqurran,qurra,!tiqurrin,Ablaut,V,-an,vowel-final; feminine plural !tiqurrin does not keep the a of qurra,,A+-n,,A+-n,author
+998,thread,ifili,fili,ifalan,fala,tifalatin,Ablaut,V,A+-n,vowel-final; feminine plural tifalatin keeps plural theme fala,,,,A+-n,rule
+1035,broken,!amrzu,mrzu,!imrzan,mrza,!timrzin,Ablaut,V,-an,vowel-final; feminine plural !timrzin does not keep the a of mrza,,,,-an,rule
+1100,gleaner,imgri,mgri,imgran,mgra,timgrin,Ablaut,V,-an,vowel-final; feminine plural timgrin does not keep the a of mgra,,,,-an,rule
+1136,grinding,!ikizzi,kizzi,!ikazzan,kazza,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1147,cave,ifri,fri,ifran,fra,tifrin,Ablaut,V,-an,vowel-final; feminine plural tifrin does not keep the a of fra,,,,-an,rule
+1177,heir,imkkisi,mkkisi,imkkasan,mkkasa,timkkasin,Ablaut,V,-an,vowel-final; feminine plural timkkasin does not keep the a of mkkasa,,,,-an,rule
+1207,intestine,iliwi,liwi,ilawan,lawa,tilawatin,Ablaut,V,A+-n,vowel-final; feminine plural tilawatin keeps plural theme lawa,,,,A+-n,rule
+1233,day laborer,imkiri,mkiri,imkaran,mkara,timkirin,Ablaut,V,-an,vowel-final; feminine plural timkirin does not keep the a of mkara,"feminine plural looks built on the singular theme, not the plural",,,-an,rule
+1281,rag,ibrdi,brdi,ibrdan,brda,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1387,sparrow,!izikki,zikki,!izakkan,zakka,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1418,fly,izi,izi,izan,iza,tizatin,Ablaut,V,A+-n,vowel-final; feminine plural tizatin keeps plural theme iza,,,,A+-n,rule
+1473,food,amtʃu,mtʃu,imtʃan,mtʃa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1474,"guest, an invited person",imzdi,mzdi,imzdan,mzda,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1475,core,aʁʷrmi,ʁʷrmi,iʁʷrman,ʁʷrma,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1505,Haha native (region of Morocco),iħiħi,ħiħi,iħaħan,ħaħa,tiħiħin,Ablaut,V,-an,vowel-final; feminine plural tiħiħin does not keep the a of ħaħa,"feminine plural looks built on the singular theme, not the plural",,,-an,rule
+1602,stone,!azru,zru,!izran,zra,!tizratin,Ablaut,V,A+-n,vowel-final; feminine plural !tizratin keeps plural theme zra,,,,A+-n,rule
+1640,fold,!inidi,nidi,!inadan,nada,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1649,poem,izli,zli,izlan,zla,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1721,chip,aggʷrdi,ggʷrdi,iggʷrdan,ggʷrda,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1783,meal,utʃi,utʃi,utʃan,utʃa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1849,dirty person,amrku,mrku,imrkan,mrka,timrkin,Ablaut,V,-an,vowel-final; feminine plural timrkin does not keep the a of mrka,,,,-an,rule
+1879,beetle,igiʒʒi,giʒʒi,igaʒʒan,gaʒʒa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1949,ploughshare,,gʷrsa,,gʷrsiw,tigʷrsiwin,Ablaut,V,A+-n,vowel-final; feminine plural tigʷrsiwin keeps plural theme gʷrsiw,plural theme does not end in a,,,A+-n,rule
+1950,thirst,irifi,rifi,irafan,rafa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+2037,sandstorm,iʒiχχi,ʒiχχi,iʒaχχan,ʒaχχa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+2128,person killed in action,iniʁi,niʁi,inaʁan,naʁa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+2139,utensil,afʃku,fʃku,ifʃkan,fʃka,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+2140,utensil to mix,asrwi,srwi,isrwan,srwa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+2168,strong wind,iʒiwwi,ʒiwwi,iʒiwwan,ʒiwwa,,Ablaut,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+2175,orchard,urti,urti,urtan,urta,turtin,Ablaut,V,-an,vowel-final; feminine plural turtin does not keep the a of urta,,,,-an,rule
+2180,"vesse, flatulence",akuʃʃi,kuʃʃi,ikuʃʃan,kuʃʃa,tikuʃʃin,Ablaut,V,-an,vowel-final; feminine plural tikuʃʃin does not keep the a of kuʃʃa,,,,-an,rule
+2658,mosque,,mzgida,,mzgadiw,timzgadiwin,Ablaut,V,A+-n,vowel-final; feminine plural timzgadiwin keeps plural theme mzgadiw,plural theme does not end in a,,,A+-n,rule
+307,goat,ikru,kru,ikrwan,krwa,,Final A,V,excluded,"vowel-final theme, no feminine plural",,-an,,-an,author
+1012,liver,,asa,,asw,taswin,Final A,V,A+-n,vowel-final; feminine plural taswin keeps plural theme asw,plural theme does not end in a,excluded,,excluded,author
+1021,ditch,!agʷdi,gʷdi,!igʷdjan,gʷdja,!tigʷdjin,Final A,V,-an,vowel-final; feminine plural !tigʷdjin does not keep the a of gʷdja,"feminine plural looks built on the singular theme, not the plural",,,-an,rule
+1046,sling,ildi,ildi,ildjan,ildja,,Final A,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+1454,nest,asddi,sddi,isddjan,sddja,,Final A,V,excluded,"vowel-final theme, no feminine plural",,,,excluded,rule
+2147,vagina,ibʃʃi,bʃʃi,ibʃwan,bʃwa,tibʃwin,Final A,V,-an,vowel-final; feminine plural tibʃwin does not keep the a of bʃwa,,,,-an,rule

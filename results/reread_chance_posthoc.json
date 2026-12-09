@@ -1,0 +1,97 @@
+{
+ "External, exploration set": {
+  "n": 732,
+  "levels": {
+   "consonant_count": {
+    "n_keys": 6,
+    "raw": 0.508,
+    "chance": 0.401,
+    "corrected": 0.108
+   },
+   "derivation": {
+    "n_keys": 12,
+    "raw": 0.556,
+    "chance": 0.399,
+    "corrected": 0.157
+   },
+   "foot": {
+    "n_keys": 10,
+    "raw": 0.664,
+    "chance": 0.413,
+    "corrected": 0.251
+   },
+   "abstract_cv": {
+    "n_keys": 43,
+    "raw": 0.686,
+    "chance": 0.473,
+    "corrected": 0.213
+   },
+   "lh": {
+    "n_keys": 14,
+    "raw": 0.691,
+    "chance": 0.436,
+    "corrected": 0.255
+   },
+   "last_vowel": {
+    "n_keys": 4,
+    "raw": 0.715,
+    "chance": 0.399,
+    "corrected": 0.316
+   },
+   "melody": {
+    "n_keys": 14,
+    "raw": 0.764,
+    "chance": 0.456,
+    "corrected": 0.307
+   },
+   "vocalised": {
+    "n_keys": 124,
+    "raw": 0.81,
+    "chance": 0.487,
+    "corrected": 0.323
+   }
+  },
+  "differences": {
+   "vocalised - abstract_cv": {
+    "corrected": 0.11,
+    "ci95": [
+     0.075,
+     0.147
+    ],
+    "raw": 0.124
+   },
+   "vocalised - last_vowel": {
+    "corrected": 0.007,
+    "ci95": [
+     -0.026,
+     0.04
+    ],
+    "raw": 0.095
+   },
+   "melody - last_vowel": {
+    "corrected": -0.009,
+    "ci95": [
+     -0.044,
+     0.025
+    ],
+    "raw": 0.048
+   },
+   "last_vowel - abstract_cv": {
+    "corrected": 0.103,
+    "ci95": [
+     0.057,
+     0.153
+    ],
+    "raw": 0.03
+   },
+   "vocalised - melody": {
+    "corrected": 0.015,
+    "ci95": [
+     -0.017,
+     0.048
+    ],
+    "raw": 0.046
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "correction": {
+  "a_last_vowel": -0.002308233373912727,
+  "a_vocalised": -0.07736791431424503,
+  "bp_vocalised": -0.10933241943640691
+ },
+ "C_shuffle_corrected_means": {
+  "a_last_vowel": -0.005255481884344087,
+  "a_vocalised": -0.012710617960370929,
+  "bp_vocalised": 0.002792972723402426
+ },
+ "C_shuffle_pass": false,
+ "C_bootstrap": {
+  "U_a_vocalised_ci": [
+   -0.012037943563283788,
+   0.033742017651630554
+  ],
+  "diff_ci": [
+   -0.09034701407973053,
+   0.006689780184031245
+  ],
+  "ratio_ci": [
+   -3.0247991450931564,
+   2.8031064098522966
+  ]
+ },
+ "C_bootstrap_pass": true,
+ "all_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "U_real": {
+  "a_last_vowel": 0.18312588940898444,
+  "a_vocalised": 0.17784000666440292,
+  "bp_vocalised": -0.0041257372402634385
+ },
+ "null_within_mean": -0.09470544566692769,
+ "null_within_sd": 0.037738385613707404,
+ "bp_corrected_within": 0.09057970842666425,
+ "a_corrected": 0.2567333624804691,
+ "prior_train_bp": 0.6705202312138728,
+ "bp_values": [
+  "unchanged",
+  "changed"
+ ],
+ "diff_within": 0.16615365405380483
+}

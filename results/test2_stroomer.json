@@ -1,0 +1,103 @@
+{
+ "n_in_scope": 3643,
+ "n_new": 2643,
+ "n_shared": 1000,
+ "primary (new nouns)": {
+  "Test 2": {
+   "table": [
+    [
+     736,
+     149
+    ],
+    [
+     199,
+     445
+    ]
+   ],
+   "n_group": 885,
+   "n_rest": 644,
+   "rate_group": 0.831638418079096,
+   "rate_rest": 0.3090062111801242,
+   "p_one_sided": 2.1545243108810828e-98,
+   "odds_ratio": 11.045833192809686,
+   "or_95ci": [
+    8.664924875842827,
+    14.080956577423116
+   ],
+   "minimum_met": true,
+   "holm_significant": true,
+   "verdict": "confirmed"
+  },
+  "plural_type_by_last_vowel": {
+   "a": {
+    "External": 736,
+    "Internal": 29,
+    "Mixed": 120
+   },
+   "i": {
+    "External": 527,
+    "Internal": 153,
+    "Mixed": 216
+   },
+   "none": {
+    "External": 82,
+    "Internal": 74,
+    "Mixed": 62
+   },
+   "u": {
+    "External": 199,
+    "Internal": 347,
+    "Mixed": 98
+   }
+  }
+ },
+ "secondary: all in-scope nouns": {
+  "Test 2": {
+   "table": [
+    [
+     1072,
+     208
+    ],
+    [
+     250,
+     637
+    ]
+   ],
+   "n_group": 1280,
+   "n_rest": 887,
+   "rate_group": 0.8375,
+   "rate_rest": 0.2818489289740699,
+   "p_one_sided": 1.5426300765588462e-155,
+   "odds_ratio": 13.132,
+   "or_95ci": [
+    10.661181388127812,
+    16.175451642914357
+   ],
+   "minimum_met": true,
+   "holm_significant": true,
+   "verdict": "confirmed"
+  },
+  "plural_type_by_last_vowel": {
+   "a": {
+    "External": 1072,
+    "Internal": 49,
+    "Mixed": 159
+   },
+   "i": {
+    "External": 673,
+    "Internal": 198,
+    "Mixed": 293
+   },
+   "none": {
+    "External": 102,
+    "Internal": 107,
+    "Mixed": 103
+   },
+   "u": {
+    "External": 250,
+    "Internal": 503,
+    "Mixed": 134
+   }
+  }
+ }
+}

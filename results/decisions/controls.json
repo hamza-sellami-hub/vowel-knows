@@ -1,0 +1,41 @@
+{
+ "C_shuffle": {
+  "vocalised": {
+   "mean": -0.07730451902325819,
+   "max": 0.00198838891739761
+  },
+  "last_vowel": {
+   "mean": -0.0005382703974403286,
+   "max": 0.06577228279800573
+  },
+  "edge4": {
+   "mean": -0.03728541315038154,
+   "max": 0.03953271895806043
+  },
+  "pass": false
+ },
+ "C_identity": {
+  "U": 0.9984390559318522,
+  "pass_": true
+ },
+ "C_pairing": {
+  "U_shifted": -0.4064562541424115,
+  "pass_": true
+ },
+ "C_subset": {
+  "planted_a_caught": true,
+  "pass_": true
+ },
+ "C_bootstrap": {
+  "U_a_vocalised_ci": [
+   -0.6068098775791277,
+   -0.45845769161621563
+  ],
+  "diff_ci": [
+   -0.509223057441286,
+   -0.33926602307472126
+  ],
+  "pass_": false
+ },
+ "all_pass": false
+}
